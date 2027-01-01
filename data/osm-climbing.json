@@ -55,9 +55,9 @@
    "id": "osm-node-10053692864",
    "osmType": "node",
    "osmId": 10053692864,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Doss di Santa Brigida",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.290845,
    "longitude": 10.876529,
    "aspect": null,
@@ -97,9 +97,9 @@
    "id": "osm-node-10106414677",
    "osmType": "node",
    "osmId": 10106414677,
-   "category": "venue",
+   "category": "crag",
    "name": "La Rossa",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.884736,
    "longitude": 8.444891,
    "aspect": null,
@@ -479,9 +479,9 @@
    "id": "osm-node-10272162562",
    "osmType": "node",
    "osmId": 10272162562,
-   "category": "venue",
+   "category": "crag",
    "name": "la Falesia di Oreste",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.010285,
    "longitude": 9.299532,
    "aspect": null,
@@ -491,7 +491,7 @@
    "id": "osm-node-10288822090",
    "osmType": "node",
    "osmId": 10288822090,
-   "category": "other",
+   "category": "venue",
    "name": null,
    "climbing": null,
    "latitude": 46.447263,
@@ -575,9 +575,9 @@
    "id": "osm-node-10745315921",
    "osmType": "node",
    "osmId": 10745315921,
-   "category": "venue",
+   "category": "crag",
    "name": "Crazy Crack",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.311921,
    "longitude": 9.403113,
    "aspect": null,
@@ -587,9 +587,9 @@
    "id": "osm-node-10746408477",
    "osmType": "node",
    "osmId": 10746408477,
-   "category": "venue",
+   "category": "crag",
    "name": "La Caurga",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.157345,
    "longitude": 9.663791,
    "aspect": null,
@@ -648,9 +648,9 @@
    "id": "osm-node-10873823042",
    "osmType": "node",
    "osmId": 10873823042,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Zambana Vecchia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.137839,
    "longitude": 11.073843,
    "aspect": null,
@@ -672,9 +672,9 @@
    "id": "osm-node-10980252328",
    "osmType": "node",
    "osmId": 10980252328,
-   "category": "venue",
+   "category": "crag",
    "name": "Via Intersezionale del monte Pirchiriano",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.103564,
    "longitude": 7.342531,
    "aspect": null,
@@ -1010,9 +1010,9 @@
    "id": "osm-node-11073354980",
    "osmType": "node",
    "osmId": 11073354980,
-   "category": "venue",
+   "category": "crag",
    "name": "Paradìs di càn",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.278033,
    "longitude": 9.342874,
    "aspect": null,
@@ -1034,9 +1034,9 @@
    "id": "osm-node-11080971554",
    "osmType": "node",
    "osmId": 11080971554,
-   "category": "venue",
+   "category": "crag",
    "name": "La Vaccherezza-Viola",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.167581,
    "longitude": 7.262771,
    "aspect": null,
@@ -1336,9 +1336,9 @@
    "id": "osm-node-11435079544",
    "osmType": "node",
    "osmId": 11435079544,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.076782,
    "longitude": 10.725394,
    "aspect": null,
@@ -1520,9 +1520,9 @@
    "id": "osm-node-11898905839",
    "osmType": "node",
    "osmId": 11898905839,
-   "category": "venue",
+   "category": "crag",
    "name": "Pilastro dei Pitoti",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.861925,
    "longitude": 10.133645,
    "aspect": null,
@@ -1539,17 +1539,17 @@
    "longitude": 10.133365,
    "aspect": null,
    "details": {},
-   "crag": null,
+   "crag": "osm-node-11898905839",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-11898905841",
    "osmType": "node",
    "osmId": 11898905841,
-   "category": "venue",
+   "category": "crag",
    "name": "Mazinga",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.860231,
    "longitude": 10.132689,
    "aspect": null,
@@ -1570,9 +1570,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905841",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-11920427754",
@@ -1667,9 +1667,9 @@
    "id": "osm-node-11928512955",
    "osmType": "node",
    "osmId": 11928512955,
-   "category": "venue",
+   "category": "crag",
    "name": "California",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.377162,
    "longitude": 7.209702,
    "aspect": null,
@@ -1707,9 +1707,9 @@
    "id": "osm-node-11942489104",
    "osmType": "node",
    "osmId": 11942489104,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Fusine",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.116138,
    "longitude": 10.135544,
    "aspect": null,
@@ -1958,9 +1958,9 @@
    "id": "osm-node-12172355976",
    "osmType": "node",
    "osmId": 12172355976,
-   "category": "venue",
+   "category": "crag",
    "name": "Palm beach - settore moulinette",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.36531,
    "longitude": 9.366499,
    "aspect": null,
@@ -1970,9 +1970,9 @@
    "id": "osm-node-12175014672",
    "osmType": "node",
    "osmId": 12175014672,
-   "category": "venue",
+   "category": "crag",
    "name": "Palm Beach",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.364993,
    "longitude": 9.365002,
    "aspect": null,
@@ -2137,9 +2137,9 @@
    "id": "osm-node-12404571819",
    "osmType": "node",
    "osmId": 12404571819,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia di Monti (settore alto)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.87073,
    "longitude": 10.130499,
    "aspect": null,
@@ -2149,9 +2149,9 @@
    "id": "osm-node-12404571820",
    "osmType": "node",
    "osmId": 12404571820,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia di Monti (settore basso)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.871099,
    "longitude": 10.131626,
    "aspect": null,
@@ -2966,9 +2966,9 @@
    "id": "osm-node-12465615439",
    "osmType": "node",
    "osmId": 12465615439,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia delle Finiere",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.114584,
    "longitude": 6.965034,
    "aspect": null,
@@ -3214,9 +3214,9 @@
    "id": "osm-node-12758921777",
    "osmType": "node",
    "osmId": 12758921777,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.9163,
    "longitude": 8.632901,
    "aspect": null,
@@ -3231,9 +3231,9 @@
    "id": "osm-node-12758921778",
    "osmType": "node",
    "osmId": 12758921778,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.916393,
    "longitude": 8.632742,
    "aspect": null,
@@ -3248,9 +3248,9 @@
    "id": "osm-node-12758942029",
    "osmType": "node",
    "osmId": 12758942029,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.916155,
    "longitude": 8.632707,
    "aspect": null,
@@ -3787,9 +3787,9 @@
    "id": "osm-node-12890702346",
    "osmType": "node",
    "osmId": 12890702346,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia - San Martino",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.170601,
    "longitude": 7.002478,
    "aspect": null,
@@ -7582,27 +7582,6 @@
    }
   },
   {
-   "id": "osm-node-13018258016",
-   "osmType": "node",
-   "osmId": 13018258016,
-   "category": "point",
-   "name": "Falesia Dell'Attico",
-   "climbing": null,
-   "latitude": 44.265646,
-   "longitude": 7.774572,
-   "aspect": null,
-   "details": {
-    "gradeMin": "4",
-    "gradeMax": "6b",
-    "rock": "quartzite",
-    "rockIt": "quarzite",
-    "styles": [
-     "sport"
-    ],
-    "website": "https://www.gulliver.it/itinerari/miroglio-attico-falesia/#main"
-   }
-  },
-  {
    "id": "osm-node-13022946699",
    "osmType": "node",
    "osmId": 13022946699,
@@ -7686,9 +7665,9 @@
    "id": "osm-node-13028392230",
    "osmType": "node",
    "osmId": 13028392230,
-   "category": "venue",
+   "category": "crag",
    "name": "Parete dei Cervi",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.123073,
    "longitude": 7.025466,
    "aspect": null,
@@ -8379,9 +8358,9 @@
    "id": "osm-node-13084116486",
    "osmType": "node",
    "osmId": 13084116486,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.981387,
    "longitude": 8.367097,
    "aspect": null,
@@ -8492,9 +8471,9 @@
    "id": "osm-node-13084570501",
    "osmType": "node",
    "osmId": 13084570501,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.030619,
    "longitude": 8.255408,
    "aspect": null,
@@ -8537,9 +8516,9 @@
     "grade": "6a",
     "pitches": 3
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-13130468665",
@@ -8558,9 +8537,9 @@
     "grade": "5c",
     "pitches": 2
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-13130474394",
@@ -8579,9 +8558,9 @@
     "grade": "6a",
     "pitches": 4
    },
-   "crag": "osm-node-9798707997",
+   "crag": "osm-relation-21916228",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-13143956428",
@@ -9087,9 +9066,9 @@
    "id": "osm-node-13197263574",
    "osmType": "node",
    "osmId": 13197263574,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.206012,
    "longitude": 11.039121,
    "aspect": null,
@@ -9123,9 +9102,9 @@
    "id": "osm-node-13253639193",
    "osmType": "node",
    "osmId": 13253639193,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Valguasia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.781168,
    "longitude": 9.777229,
    "aspect": null,
@@ -9135,9 +9114,9 @@
    "id": "osm-node-13253639194",
    "osmType": "node",
    "osmId": 13253639194,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Scoglio",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.778297,
    "longitude": 9.778408,
    "aspect": null,
@@ -9147,9 +9126,9 @@
    "id": "osm-node-13253639196",
    "osmType": "node",
    "osmId": 13253639196,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Minolandia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.778601,
    "longitude": 9.780786,
    "aspect": null,
@@ -9159,9 +9138,9 @@
    "id": "osm-node-13253935938",
    "osmType": "node",
    "osmId": 13253935938,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Orrido",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.778297,
    "longitude": 9.780671,
    "aspect": null,
@@ -9171,9 +9150,9 @@
    "id": "osm-node-13253935943",
    "osmType": "node",
    "osmId": 13253935943,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Poppa e Prua",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.779347,
    "longitude": 9.778491,
    "aspect": null,
@@ -9233,9 +9212,9 @@
    "id": "osm-node-13254442739",
    "osmType": "node",
    "osmId": 13254442739,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961656,
    "longitude": 9.735919,
    "aspect": null,
@@ -9256,9 +9235,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-3898559962",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13254646516",
@@ -9275,9 +9254,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-3898559962",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13255908160",
@@ -9294,9 +9273,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905841",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13255908161",
@@ -9313,9 +9292,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905841",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13255908169",
@@ -9332,9 +9311,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905841",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13255988752",
@@ -9351,9 +9330,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905839",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13255988754",
@@ -9370,9 +9349,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-11898905839",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13256007581",
@@ -9385,9 +9364,9 @@
    "longitude": 10.133855,
    "aspect": null,
    "details": {},
-   "crag": null,
+   "crag": "osm-node-11898905839",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13256066507",
@@ -9400,17 +9379,17 @@
    "longitude": 10.1343,
    "aspect": null,
    "details": {},
-   "crag": null,
+   "crag": "osm-node-11898905839",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13261022933",
    "osmType": "node",
    "osmId": 13261022933,
-   "category": "venue",
+   "category": "crag",
    "name": "Cividate 2/C",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.939142,
    "longitude": 10.249588,
    "aspect": null,
@@ -9431,9 +9410,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-13261022965",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13261022941",
@@ -9450,17 +9429,17 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-13261022965",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13261022965",
    "osmType": "node",
    "osmId": 13261022965,
-   "category": "venue",
+   "category": "crag",
    "name": "Corno Gas",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.894694,
    "longitude": 10.203831,
    "aspect": null,
@@ -9481,9 +9460,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-13261022965",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-13261058865",
@@ -9500,7 +9479,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261058869",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9508,9 +9487,9 @@
    "id": "osm-node-13261058867",
    "osmType": "node",
    "osmId": 13261058867,
-   "category": "venue",
+   "category": "crag",
    "name": "Settore Dx",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.94098,
    "longitude": 10.253381,
    "aspect": null,
@@ -9531,7 +9510,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261058871",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9539,9 +9518,9 @@
    "id": "osm-node-13261058869",
    "osmType": "node",
    "osmId": 13261058869,
-   "category": "venue",
+   "category": "crag",
    "name": "Settore D",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.940833,
    "longitude": 10.252503,
    "aspect": null,
@@ -9551,9 +9530,9 @@
    "id": "osm-node-13261058871",
    "osmType": "node",
    "osmId": 13261058871,
-   "category": "venue",
+   "category": "crag",
    "name": "Settore F",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.940709,
    "longitude": 10.252226,
    "aspect": null,
@@ -9574,7 +9553,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261058867",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9593,7 +9572,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261022933",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9612,7 +9591,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261022933",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9631,7 +9610,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-235311109",
+   "crag": "osm-node-13261022933",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -9650,7 +9629,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-423004800",
+   "crag": "osm-node-6774795675",
    "sector": "osm-way-423220241",
    "linkedBy": "distance"
   },
@@ -9658,9 +9637,9 @@
    "id": "osm-node-13265485909",
    "osmType": "node",
    "osmId": 13265485909,
-   "category": "venue",
+   "category": "crag",
    "name": "Valgua: Funghetto",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.782971,
    "longitude": 9.774601,
    "aspect": null,
@@ -10078,9 +10057,9 @@
    "id": "osm-node-13358990982",
    "osmType": "node",
    "osmId": 13358990982,
-   "category": "venue",
+   "category": "crag",
    "name": "Striature Nere",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.145582,
    "longitude": 7.122827,
    "aspect": null,
@@ -10090,9 +10069,9 @@
    "id": "osm-node-13358996449",
    "osmType": "node",
    "osmId": 13358996449,
-   "category": "venue",
+   "category": "crag",
    "name": "Terrazze di Avalon",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.146157,
    "longitude": 7.123281,
    "aspect": null,
@@ -10210,9 +10189,9 @@
    "id": "osm-node-13519883872",
    "osmType": "node",
    "osmId": 13519883872,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia di Colloro",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.009201,
    "longitude": 8.313592,
    "aspect": null,
@@ -10267,17 +10246,17 @@
    "longitude": 10.826782,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-node-9798717408",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-13709403146",
    "osmType": "node",
    "osmId": 13709403146,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.25858,
    "longitude": 9.852267,
    "aspect": null,
@@ -10883,18 +10862,6 @@
    "linkedBy": "distance"
   },
   {
-   "id": "osm-node-1395199018",
-   "osmType": "node",
-   "osmId": 1395199018,
-   "category": "other",
-   "name": null,
-   "climbing": null,
-   "latitude": 46.171445,
-   "longitude": 10.747604,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-13970713562",
    "osmType": "node",
    "osmId": 13970713562,
@@ -11010,9 +10977,9 @@
    "id": "osm-node-14004272973",
    "osmType": "node",
    "osmId": 14004272973,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di roccia Guido Filisetti",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.86395,
    "longitude": 8.064816,
    "aspect": null,
@@ -11090,9 +11057,9 @@
    "id": "osm-node-14038546800",
    "osmType": "node",
    "osmId": 14038546800,
-   "category": "venue",
+   "category": "crag",
    "name": "Futur Ampola",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.858453,
    "longitude": 10.636602,
    "aspect": null,
@@ -11503,9 +11470,9 @@
    "id": "osm-node-14058633105",
    "osmType": "node",
    "osmId": 14058633105,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia dei Lupi - Settore Scuola",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.100127,
    "longitude": 6.936268,
    "aspect": null,
@@ -11536,9 +11503,9 @@
    "id": "osm-node-14062087805",
    "osmType": "node",
    "osmId": 14062087805,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia dei Lupi - Settore Ponte",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.100665,
    "longitude": 6.938278,
    "aspect": null,
@@ -12633,18 +12600,6 @@
    "linkedBy": "relation"
   },
   {
-   "id": "osm-node-14221255302",
-   "osmType": "node",
-   "osmId": 14221255302,
-   "category": "crag",
-   "name": "Monte Bento",
-   "climbing": "crag",
-   "latitude": 45.995566,
-   "longitude": 10.912607,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-1422354316",
    "osmType": "node",
    "osmId": 1422354316,
@@ -12691,7 +12646,7 @@
      "multipitch"
     ]
    },
-   "crag": "osm-way-513842818",
+   "crag": "osm-node-12172355976",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -12756,8 +12711,8 @@
     ],
     "grade": "5"
    },
-   "crag": "osm-node-9798755347",
-   "sector": "osm-node-2823299117",
+   "crag": "osm-node-9798717408",
+   "sector": null,
    "linkedBy": "distance"
   },
   {
@@ -12775,8 +12730,8 @@
      "sport"
     ]
    },
-   "crag": "osm-node-9798755347",
-   "sector": "osm-node-2823299117",
+   "crag": "osm-node-9798717408",
+   "sector": null,
    "linkedBy": "distance"
   },
   {
@@ -12794,8 +12749,8 @@
      "sport"
     ]
    },
-   "crag": "osm-node-9798755347",
-   "sector": "osm-node-2823299117",
+   "crag": "osm-node-9798717408",
+   "sector": null,
    "linkedBy": "distance"
   },
   {
@@ -12813,9 +12768,9 @@
      "sport"
     ]
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916229",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14247496152",
@@ -12832,9 +12787,9 @@
      "sport"
     ]
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916229",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14253640801",
@@ -12867,7 +12822,7 @@
    },
    "crag": "osm-relation-21446410",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14257786184",
@@ -12927,9 +12882,9 @@
    "longitude": 10.941496,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14258459887",
+   "crag": "osm-node-14258615463",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14258605894",
@@ -12942,9 +12897,9 @@
    "longitude": 10.941457,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14258459887",
+   "crag": "osm-node-14258615463",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14258611880",
@@ -12961,9 +12916,9 @@
      "sport"
     ]
    },
-   "crag": "osm-node-14258459887",
+   "crag": "osm-node-14258615463",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14258615463",
@@ -12994,7 +12949,7 @@
    },
    "crag": "osm-node-14258615463",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14258869647",
@@ -13009,7 +12964,7 @@
    "details": {},
    "crag": "osm-node-14258615463",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14261823916",
@@ -13024,7 +12979,7 @@
    "details": {},
    "crag": "osm-relation-21446410",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14263432326",
@@ -13042,22 +12997,6 @@
    }
   },
   {
-   "id": "osm-node-14265216131",
-   "osmType": "node",
-   "osmId": 14265216131,
-   "category": "crag",
-   "name": "Paramide Lakshmi",
-   "climbing": "crag",
-   "latitude": 45.97283,
-   "longitude": 10.91258,
-   "aspect": null,
-   "details": {
-    "styles": [
-     "sport"
-    ]
-   }
-  },
-  {
    "id": "osm-node-14265238430",
    "osmType": "node",
    "osmId": 14265238430,
@@ -13072,9 +13011,9 @@
      "sport"
     ]
    },
-   "crag": "osm-node-14265216131",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14266795740",
@@ -13091,9 +13030,9 @@
      "sport"
     ]
    },
-   "crag": "osm-node-14265216131",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14269954946",
@@ -14346,7 +14285,7 @@
      "sport"
     ]
    },
-   "crag": "osm-node-14280863633",
+   "crag": "osm-node-293114875",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14365,9 +14304,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-6103356415",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-14300873558",
@@ -14384,9 +14323,9 @@
      "sport"
     ]
    },
-   "crag": null,
+   "crag": "osm-node-6103356415",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-node-14302128580",
@@ -14432,8 +14371,8 @@
    "id": "osm-node-14302245275",
    "osmType": "node",
    "osmId": 14302245275,
-   "category": "other",
-   "name": null,
+   "category": "crag",
+   "name": "Sarche Upper",
    "climbing": "crag",
    "latitude": 46.040554,
    "longitude": 10.945071,
@@ -14455,7 +14394,7 @@
      "sport"
     ]
    },
-   "crag": "osm-way-1448467815",
+   "crag": "osm-node-14302245275",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14474,7 +14413,7 @@
      "sport"
     ]
    },
-   "crag": "osm-node-7657235082",
+   "crag": "osm-node-14302245275",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14489,7 +14428,7 @@
    "longitude": 10.944778,
    "aspect": null,
    "details": {},
-   "crag": "osm-way-1448467815",
+   "crag": "osm-node-14302245275",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14504,7 +14443,7 @@
    "longitude": 10.944751,
    "aspect": null,
    "details": {},
-   "crag": "osm-way-1448467815",
+   "crag": "osm-node-14302379772",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14519,7 +14458,7 @@
    "longitude": 10.944691,
    "aspect": null,
    "details": {},
-   "crag": "osm-way-1448467815",
+   "crag": "osm-node-14302379772",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14550,7 +14489,7 @@
    "longitude": 10.944702,
    "aspect": null,
    "details": {},
-   "crag": "osm-way-1448467815",
+   "crag": "osm-node-14302379772",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -14558,8 +14497,8 @@
    "id": "osm-node-14302379772",
    "osmType": "node",
    "osmId": 14302379772,
-   "category": "other",
-   "name": null,
+   "category": "crag",
+   "name": "Sarche mid",
    "climbing": "crag",
    "latitude": 46.040086,
    "longitude": 10.94475,
@@ -14776,9 +14715,9 @@
    "longitude": 10.930149,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14308123576",
+   "crag": "osm-relation-21916259",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14308651457",
@@ -14791,9 +14730,9 @@
    "longitude": 10.930154,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14308123576",
+   "crag": "osm-relation-21916259",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14308651458",
@@ -14806,9 +14745,9 @@
    "longitude": 10.930172,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14308123576",
+   "crag": "osm-relation-21916259",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14308651460",
@@ -14821,9 +14760,9 @@
    "longitude": 10.930233,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14308123576",
+   "crag": "osm-relation-21916259",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14309242986",
@@ -14836,9 +14775,9 @@
    "longitude": 10.937403,
    "aspect": null,
    "details": {},
-   "crag": "osm-way-1174013436",
+   "crag": "osm-relation-21916263",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14312549819",
@@ -14915,9 +14854,9 @@
    "id": "osm-node-14319824511",
    "osmType": "node",
    "osmId": 14319824511,
-   "category": "route",
-   "name": null,
-   "climbing": "route_bottom",
+   "category": "crag",
+   "name": "Bouscas",
+   "climbing": "crag",
    "latitude": 44.811197,
    "longitude": 7.144975,
    "aspect": null,
@@ -14925,10 +14864,7 @@
     "styles": [
      "sport"
     ]
-   },
-   "crag": null,
-   "sector": null,
-   "linkedBy": null
+   }
   },
   {
    "id": "osm-node-14321775764",
@@ -14963,9 +14899,9 @@
     "grade": "5c",
     "pitches": 6
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916229",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14325338635",
@@ -14978,9 +14914,9 @@
    "longitude": 10.828682,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-9798755348",
-   "sector": "osm-node-2823294379",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14325338636",
@@ -14993,9 +14929,9 @@
    "longitude": 10.828332,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-9798755348",
-   "sector": "osm-node-2823294379",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14325338637",
@@ -15010,9 +14946,9 @@
    "details": {
     "grade": "5c"
    },
-   "crag": "osm-node-9798755348",
-   "sector": "osm-node-2823294379",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14325338638",
@@ -15025,9 +14961,9 @@
    "longitude": 10.828385,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-9798755348",
-   "sector": "osm-node-2823294379",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-14331907419",
@@ -15068,6 +15004,111 @@
    "linkedBy": null
   },
   {
+   "id": "osm-node-14338755985",
+   "osmType": "node",
+   "osmId": 14338755985,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 46.259434,
+   "longitude": 9.852187,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14338755986",
+   "osmType": "node",
+   "osmId": 14338755986,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 46.259198,
+   "longitude": 9.85219,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14338755987",
+   "osmType": "node",
+   "osmId": 14338755987,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 46.259083,
+   "longitude": 9.852291,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14338755988",
+   "osmType": "node",
+   "osmId": 14338755988,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 46.258554,
+   "longitude": 9.851636,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14345507530",
+   "osmType": "node",
+   "osmId": 14345507530,
+   "category": "route",
+   "name": "Falesia di Pogliana",
+   "climbing": "route_bottom",
+   "latitude": 45.885066,
+   "longitude": 8.853213,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": null,
+   "sector": null,
+   "linkedBy": null
+  },
+  {
+   "id": "osm-node-14356337197",
+   "osmType": "node",
+   "osmId": 14356337197,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.869715,
+   "longitude": 10.807704,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14356536429",
+   "osmType": "node",
+   "osmId": 14356536429,
+   "category": "crag",
+   "name": "Bellavista",
+   "climbing": "crag",
+   "latitude": 45.939392,
+   "longitude": 8.70469,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14365731959",
+   "osmType": "node",
+   "osmId": 14365731959,
+   "category": "venue",
+   "name": "TOP Arrampicata",
+   "climbing": null,
+   "latitude": 45.673079,
+   "longitude": 8.708821,
+   "aspect": null,
+   "details": {
+    "website": "https://linktr.ee/asdtoparrampicata"
+   }
+  },
+  {
    "id": "osm-node-1438773974",
    "osmType": "node",
    "osmId": 1438773974,
@@ -15080,12 +15121,178 @@
    "details": {}
   },
   {
+   "id": "osm-node-14401575624",
+   "osmType": "node",
+   "osmId": 14401575624,
+   "category": "crag",
+   "name": "Red Point Wall",
+   "climbing": "crag",
+   "latitude": 45.944211,
+   "longitude": 10.892259,
+   "aspect": null,
+   "details": {
+    "rock": "limestone",
+    "rockIt": "calcare",
+    "styles": [
+     "sport"
+    ]
+   }
+  },
+  {
+   "id": "osm-node-14445964981",
+   "osmType": "node",
+   "osmId": 14445964981,
+   "category": "venue",
+   "name": "Ikigai Climbing",
+   "climbing": null,
+   "latitude": 45.613959,
+   "longitude": 8.929707,
+   "aspect": null,
+   "details": {
+    "website": "https://www.ikigai-climbing.it/"
+   }
+  },
+  {
+   "id": "osm-node-14451942541",
+   "osmType": "node",
+   "osmId": 14451942541,
+   "category": "crag",
+   "name": "Falesia del 50° Scuola PierSandro Muzio - CAI Chivasso",
+   "climbing": "crag",
+   "latitude": 45.566116,
+   "longitude": 7.84916,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14476694203",
+   "osmType": "node",
+   "osmId": 14476694203,
+   "category": "crag",
+   "name": "Placche del triangolo",
+   "climbing": "crag",
+   "latitude": 45.959191,
+   "longitude": 9.454697,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-14476694209",
+   "osmType": "node",
+   "osmId": 14476694209,
+   "category": "route",
+   "name": "Yoyomundi",
+   "climbing": "route",
+   "latitude": 45.959245,
+   "longitude": 9.455262,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-4409711985",
+   "sector": null,
+   "linkedBy": "distance"
+  },
+  {
+   "id": "osm-node-14476694210",
+   "osmType": "node",
+   "osmId": 14476694210,
+   "category": "route",
+   "name": "Mystic Man",
+   "climbing": "route",
+   "latitude": 45.95923,
+   "longitude": 9.455417,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-4409711985",
+   "sector": null,
+   "linkedBy": "distance"
+  },
+  {
+   "id": "osm-node-14476694211",
+   "osmType": "node",
+   "osmId": 14476694211,
+   "category": "route",
+   "name": "New Joe",
+   "climbing": "route",
+   "latitude": 45.959232,
+   "longitude": 9.455442,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-4409711985",
+   "sector": null,
+   "linkedBy": "distance"
+  },
+  {
+   "id": "osm-node-14476694212",
+   "osmType": "node",
+   "osmId": 14476694212,
+   "category": "route",
+   "name": "Karol Wojtyla",
+   "climbing": "route",
+   "latitude": 45.959116,
+   "longitude": 9.455583,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-4409711985",
+   "sector": null,
+   "linkedBy": "distance"
+  },
+  {
+   "id": "osm-node-14502545640",
+   "osmType": "node",
+   "osmId": 14502545640,
+   "category": "route",
+   "name": "Goulotte senza nome",
+   "climbing": "route_bottom",
+   "latitude": 46.538838,
+   "longitude": 11.810104,
+   "aspect": null,
+   "details": {},
+   "crag": null,
+   "sector": null,
+   "linkedBy": null
+  },
+  {
+   "id": "osm-node-14504210621",
+   "osmType": "node",
+   "osmId": 14504210621,
+   "category": "route",
+   "name": "Auf",
+   "climbing": "route",
+   "latitude": 45.98169,
+   "longitude": 8.421379,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": null,
+   "sector": null,
+   "linkedBy": null
+  },
+  {
    "id": "osm-node-1493354852",
    "osmType": "node",
    "osmId": 1493354852,
-   "category": "venue",
+   "category": "crag",
    "name": "Parco dell'Arrampicata Val Lomasone - Settore Roccia dei Folletti",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.972459,
    "longitude": 10.865473,
    "aspect": null,
@@ -15284,9 +15491,9 @@
    "id": "osm-node-1739484465",
    "osmType": "node",
    "osmId": 1739484465,
-   "category": "point",
+   "category": "crag",
    "name": "Lariosauro",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.873338,
    "longitude": 9.380356,
    "aspect": null,
@@ -15296,9 +15503,9 @@
    "id": "osm-node-1739484466",
    "osmType": "node",
    "osmId": 1739484466,
-   "category": "point",
+   "category": "crag",
    "name": "Lariosauro",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.873926,
    "longitude": 9.379872,
    "aspect": null,
@@ -15308,9 +15515,9 @@
    "id": "osm-node-1739484467",
    "osmType": "node",
    "osmId": 1739484467,
-   "category": "point",
+   "category": "crag",
    "name": "Bastionata del Lago (On The Road)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.875921,
    "longitude": 9.377553,
    "aspect": null,
@@ -15697,7 +15904,7 @@
    "name": "Spigolo grigio",
    "climbing": null,
    "latitude": 44.990935,
-   "longitude": 7.124927,
+   "longitude": 7.124911,
    "aspect": null,
    "details": {}
   },
@@ -15765,9 +15972,9 @@
    "id": "osm-node-2329872087",
    "osmType": "node",
    "osmId": 2329872087,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Parete Stoppani",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.859937,
    "longitude": 9.444113,
    "aspect": null,
@@ -15782,9 +15989,9 @@
    "id": "osm-node-2338603983",
    "osmType": "node",
    "osmId": 2338603983,
-   "category": "venue",
+   "category": "crag",
    "name": "Policromuro",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.929185,
    "longitude": 10.902585,
    "aspect": null,
@@ -15951,9 +16158,9 @@
    "id": "osm-node-2433775885",
    "osmType": "node",
    "osmId": 2433775885,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Erna",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.861111,
    "longitude": 9.438758,
    "aspect": null,
@@ -15975,9 +16182,9 @@
    "id": "osm-node-2433779956",
    "osmType": "node",
    "osmId": 2433779956,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Le Torrette",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.893762,
    "longitude": 9.430958,
    "aspect": null,
@@ -16038,9 +16245,9 @@
    "id": "osm-node-2437406131",
    "osmType": "node",
    "osmId": 2437406131,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia della Vela - Settore B",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.091704,
    "longitude": 11.091761,
    "aspect": null,
@@ -16057,9 +16264,9 @@
    "longitude": 10.915381,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-4187041689",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-2453549960",
@@ -16188,9 +16395,9 @@
    "id": "osm-node-2722260563",
    "osmType": "node",
    "osmId": 2722260563,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia di Rogno",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.860084,
    "longitude": 10.132539,
    "aspect": null,
@@ -16221,6 +16428,18 @@
    "details": {}
   },
   {
+   "id": "osm-node-2804667204",
+   "osmType": "node",
+   "osmId": 2804667204,
+   "category": "point",
+   "name": "Rocca Parei",
+   "climbing": null,
+   "latitude": 45.025043,
+   "longitude": 7.265125,
+   "aspect": null,
+   "details": {}
+  },
+  {
    "id": "osm-node-2806770797",
    "osmType": "node",
    "osmId": 2806770797,
@@ -16233,18 +16452,6 @@
    "details": {}
   },
   {
-   "id": "osm-node-2823294379",
-   "osmType": "node",
-   "osmId": 2823294379,
-   "category": "point",
-   "name": "Settore D, Piccolo Budda",
-   "climbing": null,
-   "latitude": 45.863738,
-   "longitude": 10.829025,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-2823299116",
    "osmType": "node",
    "osmId": 2823299116,
@@ -16253,18 +16460,6 @@
    "climbing": null,
    "latitude": 45.864175,
    "longitude": 10.827226,
-   "aspect": null,
-   "details": {}
-  },
-  {
-   "id": "osm-node-2823299117",
-   "osmType": "node",
-   "osmId": 2823299117,
-   "category": "point",
-   "name": "Settore A",
-   "climbing": null,
-   "latitude": 45.864932,
-   "longitude": 10.827642,
    "aspect": null,
    "details": {}
   },
@@ -16312,9 +16507,9 @@
    "id": "osm-node-287973907",
    "osmType": "node",
    "osmId": 287973907,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di Roccia Sasias",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.380739,
    "longitude": 10.95993,
    "aspect": null,
@@ -16440,9 +16635,9 @@
    "id": "osm-node-293114875",
    "osmType": "node",
    "osmId": 293114875,
-   "category": "venue",
+   "category": "crag",
    "name": "La Gola",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.059599,
    "longitude": 10.961261,
    "aspect": null,
@@ -16464,9 +16659,9 @@
    "id": "osm-node-2935788049",
    "osmType": "node",
    "osmId": 2935788049,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia di Portiera",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.90052,
    "longitude": 9.670885,
    "aspect": null,
@@ -16735,9 +16930,9 @@
    "id": "osm-node-3267107948",
    "osmType": "node",
    "osmId": 3267107948,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di Castei",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.152782,
    "longitude": 10.139876,
    "aspect": null,
@@ -16771,9 +16966,9 @@
    "id": "osm-node-3311820198",
    "osmType": "node",
    "osmId": 3311820198,
-   "category": "point",
+   "category": "crag",
    "name": "Falesia di Brembilla (Settore Lucertole)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.839983,
    "longitude": 9.611998,
    "aspect": null,
@@ -16783,9 +16978,9 @@
    "id": "osm-node-3311820205",
    "osmType": "node",
    "osmId": 3311820205,
-   "category": "point",
+   "category": "crag",
    "name": "Falesia di Brembilla (Settore Camos)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.840119,
    "longitude": 9.611418,
    "aspect": null,
@@ -16852,6 +17047,27 @@
    "details": {}
   },
   {
+   "id": "osm-node-3469987860",
+   "osmType": "node",
+   "osmId": 3469987860,
+   "category": "route",
+   "name": "Topo Gigio",
+   "climbing": "route_bottom",
+   "latitude": 45.863507,
+   "longitude": 10.826422,
+   "aspect": null,
+   "details": {
+    "styles": [
+     "multipitch"
+    ],
+    "grade": "5c",
+    "pitches": 3
+   },
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
+  },
+  {
    "id": "osm-node-3469987880",
    "osmType": "node",
    "osmId": 3469987880,
@@ -16868,17 +17084,17 @@
     "grade": "6a",
     "pitches": 6
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916229",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-3470008090",
    "osmType": "node",
    "osmId": 3470008090,
-   "category": "venue",
+   "category": "crag",
    "name": "Piccolo Dain - Parete della Centrale",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.047487,
    "longitude": 10.945994,
    "aspect": null,
@@ -16888,9 +17104,9 @@
    "id": "osm-node-3496660985",
    "osmType": "node",
    "osmId": 3496660985,
-   "category": "point",
+   "category": "crag",
    "name": "Falesia di Brembilla (Settore Stretching)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.839965,
    "longitude": 9.613275,
    "aspect": null,
@@ -16912,9 +17128,9 @@
    "id": "osm-node-3518138425",
    "osmType": "node",
    "osmId": 3518138425,
-   "category": "point",
+   "category": "crag",
    "name": "Il Ciampasun",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 44.811573,
    "longitude": 7.133992,
    "aspect": null,
@@ -17429,6 +17645,162 @@
    "details": {}
   },
   {
+   "id": "osm-node-3783648845",
+   "osmType": "node",
+   "osmId": 3783648845,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964348,
+   "longitude": 9.746489,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648846",
+   "osmType": "node",
+   "osmId": 3783648846,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964268,
+   "longitude": 9.746721,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648847",
+   "osmType": "node",
+   "osmId": 3783648847,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964429,
+   "longitude": 9.74681,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648848",
+   "osmType": "node",
+   "osmId": 3783648848,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964647,
+   "longitude": 9.746755,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648849",
+   "osmType": "node",
+   "osmId": 3783648849,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964653,
+   "longitude": 9.746472,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648850",
+   "osmType": "node",
+   "osmId": 3783648850,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.96449,
+   "longitude": 9.746159,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648851",
+   "osmType": "node",
+   "osmId": 3783648851,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964368,
+   "longitude": 9.746308,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648852",
+   "osmType": "node",
+   "osmId": 3783648852,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964546,
+   "longitude": 9.746462,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648853",
+   "osmType": "node",
+   "osmId": 3783648853,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964669,
+   "longitude": 9.746312,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648854",
+   "osmType": "node",
+   "osmId": 3783648854,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964566,
+   "longitude": 9.745782,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648855",
+   "osmType": "node",
+   "osmId": 3783648855,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964674,
+   "longitude": 9.745793,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648856",
+   "osmType": "node",
+   "osmId": 3783648856,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964762,
+   "longitude": 9.746015,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-3783648857",
+   "osmType": "node",
+   "osmId": 3783648857,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.964456,
+   "longitude": 9.745956,
+   "aspect": null,
+   "details": {}
+  },
+  {
    "id": "osm-node-3784955651",
    "osmType": "node",
    "osmId": 3784955651,
@@ -17523,9 +17895,9 @@
    "id": "osm-node-3898559961",
    "osmType": "node",
    "osmId": 3898559961,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia \"Porta delle Cornacchie\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961236,
    "longitude": 9.735491,
    "aspect": null,
@@ -17535,9 +17907,9 @@
    "id": "osm-node-3898559962",
    "osmType": "node",
    "osmId": 3898559962,
-   "category": "venue",
+   "category": "crag",
    "name": "Porta delle Cornacchie",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.96131,
    "longitude": 9.736447,
    "aspect": null,
@@ -17852,9 +18224,9 @@
     "grade": "5c",
     "pitches": 4
    },
-   "crag": "osm-node-9798707997",
+   "crag": "osm-relation-21916228",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-4187008998",
@@ -17873,9 +18245,9 @@
     "grade": "6a+",
     "pitches": 6
    },
-   "crag": "osm-node-9798707997",
+   "crag": "osm-relation-21916228",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-4187009046",
@@ -17895,9 +18267,9 @@
     "grade": "6a",
     "pitches": 5
    },
-   "crag": "osm-node-9798707997",
+   "crag": "osm-relation-21916228",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-4187041689",
@@ -17944,9 +18316,9 @@
    "longitude": 10.930194,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-14308123576",
+   "crag": "osm-relation-21916259",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-4189049310",
@@ -18118,11 +18490,11 @@
    "id": "osm-node-4432155793",
    "osmType": "node",
    "osmId": 4432155793,
-   "category": "point",
+   "category": "crag",
    "name": "Falesia Monte Corno",
-   "climbing": null,
-   "latitude": 45.840139,
-   "longitude": 9.611285,
+   "climbing": "crag",
+   "latitude": 45.84014,
+   "longitude": 9.611279,
    "aspect": null,
    "details": {}
   },
@@ -18203,9 +18575,9 @@
    "id": "osm-node-4478821124",
    "osmType": "node",
    "osmId": 4478821124,
-   "category": "point",
+   "category": "crag",
    "name": "Lariosauro (Branchiosauro)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.874786,
    "longitude": 9.378857,
    "aspect": null,
@@ -18215,9 +18587,9 @@
    "id": "osm-node-4478825416",
    "osmType": "node",
    "osmId": 4478825416,
-   "category": "point",
+   "category": "crag",
    "name": "Lariosauro (Strippopollo)",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.874089,
    "longitude": 9.379611,
    "aspect": null,
@@ -18286,9 +18658,9 @@
    "id": "osm-node-4498737379",
    "osmType": "node",
    "osmId": 4498737379,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia della Vela - Settore A",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.087875,
    "longitude": 11.093967,
    "aspect": null,
@@ -18451,9 +18823,9 @@
    "id": "osm-node-4730835782",
    "osmType": "node",
    "osmId": 4730835782,
-   "category": "venue",
+   "category": "crag",
    "name": "Cividate Camuno",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.940912,
    "longitude": 10.252575,
    "aspect": null,
@@ -18497,9 +18869,9 @@
    "id": "osm-node-4830519597",
    "osmType": "node",
    "osmId": 4830519597,
-   "category": "venue",
-   "name": "Palestra di roccia Prombis",
-   "climbing": null,
+   "category": "crag",
+   "name": "roccia Prombis",
+   "climbing": "crag",
    "latitude": 45.939571,
    "longitude": 11.250028,
    "aspect": null,
@@ -18616,9 +18988,9 @@
    "id": "osm-node-4895732825",
    "osmType": "node",
    "osmId": 4895732825,
-   "category": "venue",
-   "name": "Falesia Abissi",
-   "climbing": null,
+   "category": "crag",
+   "name": "Abissi",
+   "climbing": "crag",
    "latitude": 45.930076,
    "longitude": 10.903821,
    "aspect": null,
@@ -18727,9 +19099,9 @@
    "id": "osm-node-4910839643",
    "osmType": "node",
    "osmId": 4910839643,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Tre Porcellini",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.661913,
    "longitude": 10.595834,
    "aspect": null,
@@ -18822,6 +19194,162 @@
    "details": {
     "website": "http://daoneboulder.blogspot.it/p/blog-page_26.html"
    }
+  },
+  {
+   "id": "osm-node-4961746448",
+   "osmType": "node",
+   "osmId": 4961746448,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881222,
+   "longitude": 9.919123,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746449",
+   "osmType": "node",
+   "osmId": 4961746449,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881392,
+   "longitude": 9.919466,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746450",
+   "osmType": "node",
+   "osmId": 4961746450,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881543,
+   "longitude": 9.919925,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746451",
+   "osmType": "node",
+   "osmId": 4961746451,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881743,
+   "longitude": 9.920534,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746452",
+   "osmType": "node",
+   "osmId": 4961746452,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881403,
+   "longitude": 9.920576,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746453",
+   "osmType": "node",
+   "osmId": 4961746453,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.88113,
+   "longitude": 9.920759,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746454",
+   "osmType": "node",
+   "osmId": 4961746454,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880803,
+   "longitude": 9.920842,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746455",
+   "osmType": "node",
+   "osmId": 4961746455,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880395,
+   "longitude": 9.920783,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746456",
+   "osmType": "node",
+   "osmId": 4961746456,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880141,
+   "longitude": 9.920687,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746457",
+   "osmType": "node",
+   "osmId": 4961746457,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880159,
+   "longitude": 9.920499,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746458",
+   "osmType": "node",
+   "osmId": 4961746458,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880424,
+   "longitude": 9.919804,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746459",
+   "osmType": "node",
+   "osmId": 4961746459,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.880673,
+   "longitude": 9.919332,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-4961746460",
+   "osmType": "node",
+   "osmId": 4961746460,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.881029,
+   "longitude": 9.918881,
+   "aspect": null,
+   "details": {}
   },
   {
    "id": "osm-node-4972695294",
@@ -19106,9 +19634,9 @@
    "id": "osm-node-5140946526",
    "osmType": "node",
    "osmId": 5140946526,
-   "category": "venue",
+   "category": "crag",
    "name": "Muro dell'Asino",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.930044,
    "longitude": 10.887371,
    "aspect": "W",
@@ -19162,9 +19690,9 @@
    "id": "osm-node-5171079124",
    "osmType": "node",
    "osmId": 5171079124,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra Comunale di Arrampicata della Sassella",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.163163,
    "longitude": 9.830355,
    "aspect": null,
@@ -19315,25 +19843,6 @@
    }
   },
   {
-   "id": "osm-node-5462504409",
-   "osmType": "node",
-   "osmId": 5462504409,
-   "category": "crag",
-   "name": "Grande Reset",
-   "climbing": "crag",
-   "latitude": 44.268796,
-   "longitude": 7.766785,
-   "aspect": null,
-   "details": {
-    "rock": "quartzite",
-    "rockIt": "quarzite",
-    "styles": [
-     "sport"
-    ],
-    "website": "https://www.cuneoclimbing.it/new/2024/12/11/miroglio-falesia-grande-reset/"
-   }
-  },
-  {
    "id": "osm-node-5501538122",
    "osmType": "node",
    "osmId": 5501538122,
@@ -19365,9 +19874,9 @@
    "id": "osm-node-5507936241",
    "osmType": "node",
    "osmId": 5507936241,
-   "category": "venue",
+   "category": "crag",
    "name": "Piancogno Canyon",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.938553,
    "longitude": 10.246441,
    "aspect": null,
@@ -19587,18 +20096,6 @@
    "details": {}
   },
   {
-   "id": "osm-node-5857238943",
-   "osmType": "node",
-   "osmId": 5857238943,
-   "category": "other",
-   "name": null,
-   "climbing": null,
-   "latitude": 45.938503,
-   "longitude": 8.44605,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-5865805696",
    "osmType": "node",
    "osmId": 5865805696,
@@ -19617,8 +20114,8 @@
    "category": "venue",
    "name": "Manga Climbing",
    "climbing": null,
-   "latitude": 45.516049,
-   "longitude": 9.222826,
+   "latitude": 45.516218,
+   "longitude": 9.222575,
    "aspect": null,
    "details": {
     "website": "https://www.mangaclimbing.it/"
@@ -19628,9 +20125,9 @@
    "id": "osm-node-5990480767",
    "osmType": "node",
    "osmId": 5990480767,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.494591,
    "longitude": 7.878381,
    "aspect": null,
@@ -19664,9 +20161,9 @@
     ],
     "pitches": 13
    },
-   "crag": "osm-node-4187041689",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-6052997627",
@@ -19684,9 +20181,9 @@
     ],
     "pitches": 10
    },
-   "crag": "osm-node-4187041689",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-6055108997",
@@ -19756,13 +20253,19 @@
    "id": "osm-node-6103356415",
    "osmType": "node",
    "osmId": 6103356415,
-   "category": "venue",
+   "category": "crag",
    "name": "Bassilandia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.055593,
    "longitude": 10.959911,
    "aspect": null,
-   "details": {}
+   "details": {
+    "rock": "limestone",
+    "rockIt": "calcare",
+    "styles": [
+     "sport"
+    ]
+   }
   },
   {
    "id": "osm-node-6115517596",
@@ -19848,9 +20351,9 @@
    "id": "osm-node-6201229475",
    "osmType": "node",
    "osmId": 6201229475,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di roccia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.047123,
    "longitude": 8.256412,
    "aspect": null,
@@ -20021,9 +20524,9 @@
    "id": "osm-node-6354877534",
    "osmType": "node",
    "osmId": 6354877534,
-   "category": "venue",
+   "category": "crag",
    "name": "Balena bassa",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.871639,
    "longitude": 8.445137,
    "aspect": null,
@@ -20057,9 +20560,9 @@
    "id": "osm-node-6380885157",
    "osmType": "node",
    "osmId": 6380885157,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Cola Grant",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.938116,
    "longitude": 11.115278,
    "aspect": null,
@@ -20100,9 +20603,9 @@
    "id": "osm-node-6432886287",
    "osmType": "node",
    "osmId": 6432886287,
-   "category": "venue",
-   "name": "Palestra Arrampicata di Comano",
-   "climbing": null,
+   "category": "crag",
+   "name": "Arrampicata di Comano",
+   "climbing": "crag",
    "latitude": 46.03771,
    "longitude": 10.902533,
    "aspect": null,
@@ -20275,9 +20778,9 @@
    "id": "osm-node-6548526942",
    "osmType": "node",
    "osmId": 6548526942,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Donatella Coppa",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.667517,
    "longitude": 8.111589,
    "aspect": null,
@@ -20299,9 +20802,9 @@
    "id": "osm-node-6643124643",
    "osmType": "node",
    "osmId": 6643124643,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.248609,
    "longitude": 11.234697,
    "aspect": null,
@@ -20474,6 +20977,366 @@
    "details": {}
   },
   {
+   "id": "osm-node-6727454528",
+   "osmType": "node",
+   "osmId": 6727454528,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961735,
+   "longitude": 9.735969,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454529",
+   "osmType": "node",
+   "osmId": 6727454529,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961596,
+   "longitude": 9.735769,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454530",
+   "osmType": "node",
+   "osmId": 6727454530,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961548,
+   "longitude": 9.735877,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454531",
+   "osmType": "node",
+   "osmId": 6727454531,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961676,
+   "longitude": 9.735993,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454532",
+   "osmType": "node",
+   "osmId": 6727454532,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961517,
+   "longitude": 9.735561,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454533",
+   "osmType": "node",
+   "osmId": 6727454533,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961164,
+   "longitude": 9.735405,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454534",
+   "osmType": "node",
+   "osmId": 6727454534,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961035,
+   "longitude": 9.73529,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454535",
+   "osmType": "node",
+   "osmId": 6727454535,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.960916,
+   "longitude": 9.735344,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454536",
+   "osmType": "node",
+   "osmId": 6727454536,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961104,
+   "longitude": 9.735504,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454537",
+   "osmType": "node",
+   "osmId": 6727454537,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961474,
+   "longitude": 9.735644,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454538",
+   "osmType": "node",
+   "osmId": 6727454538,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961621,
+   "longitude": 9.735344,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454539",
+   "osmType": "node",
+   "osmId": 6727454539,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961671,
+   "longitude": 9.735459,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454540",
+   "osmType": "node",
+   "osmId": 6727454540,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961643,
+   "longitude": 9.735486,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454541",
+   "osmType": "node",
+   "osmId": 6727454541,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961554,
+   "longitude": 9.735386,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454542",
+   "osmType": "node",
+   "osmId": 6727454542,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961408,
+   "longitude": 9.735352,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454543",
+   "osmType": "node",
+   "osmId": 6727454543,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961293,
+   "longitude": 9.735309,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454544",
+   "osmType": "node",
+   "osmId": 6727454544,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961309,
+   "longitude": 9.735268,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454545",
+   "osmType": "node",
+   "osmId": 6727454545,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961475,
+   "longitude": 9.735319,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454546",
+   "osmType": "node",
+   "osmId": 6727454546,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961628,
+   "longitude": 9.736403,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454547",
+   "osmType": "node",
+   "osmId": 6727454547,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961518,
+   "longitude": 9.736482,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454548",
+   "osmType": "node",
+   "osmId": 6727454548,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961372,
+   "longitude": 9.736478,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454549",
+   "osmType": "node",
+   "osmId": 6727454549,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961232,
+   "longitude": 9.736534,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454550",
+   "osmType": "node",
+   "osmId": 6727454550,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961034,
+   "longitude": 9.736711,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454551",
+   "osmType": "node",
+   "osmId": 6727454551,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.960963,
+   "longitude": 9.73688,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454552",
+   "osmType": "node",
+   "osmId": 6727454552,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.960853,
+   "longitude": 9.736889,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454553",
+   "osmType": "node",
+   "osmId": 6727454553,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.960947,
+   "longitude": 9.73666,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454554",
+   "osmType": "node",
+   "osmId": 6727454554,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961103,
+   "longitude": 9.736492,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454555",
+   "osmType": "node",
+   "osmId": 6727454555,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961223,
+   "longitude": 9.736408,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454556",
+   "osmType": "node",
+   "osmId": 6727454556,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961391,
+   "longitude": 9.736366,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-6727454557",
+   "osmType": "node",
+   "osmId": 6727454557,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.961525,
+   "longitude": 9.736342,
+   "aspect": null,
+   "details": {}
+  },
+  {
    "id": "osm-node-6735355902",
    "osmType": "node",
    "osmId": 6735355902,
@@ -20527,9 +21390,9 @@
    "id": "osm-node-6774794501",
    "osmType": "node",
    "osmId": 6774794501,
-   "category": "venue",
+   "category": "crag",
    "name": "Ecomostro",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.029753,
    "longitude": 10.356969,
    "aspect": null,
@@ -20539,9 +21402,9 @@
    "id": "osm-node-6774795674",
    "osmType": "node",
    "osmId": 6774795674,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.02356,
    "longitude": 10.354242,
    "aspect": null,
@@ -20551,9 +21414,9 @@
    "id": "osm-node-6774795675",
    "osmType": "node",
    "osmId": 6774795675,
-   "category": "venue",
+   "category": "crag",
    "name": "Cimbergo",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.025521,
    "longitude": 10.355324,
    "aspect": null,
@@ -20589,9 +21452,9 @@
    "id": "osm-node-6828781914",
    "osmType": "node",
    "osmId": 6828781914,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.542362,
    "longitude": 7.867206,
    "aspect": null,
@@ -20601,9 +21464,9 @@
    "id": "osm-node-6832285372",
    "osmType": "node",
    "osmId": 6832285372,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.861112,
    "longitude": 9.232332,
    "aspect": null,
@@ -20613,9 +21476,9 @@
    "id": "osm-node-6861655431",
    "osmType": "node",
    "osmId": 6861655431,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di Roccia Oliva",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.714736,
    "longitude": 8.168562,
    "aspect": null,
@@ -20758,9 +21621,9 @@
    "id": "osm-node-7101145661",
    "osmType": "node",
    "osmId": 7101145661,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia \"la Costa\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.072452,
    "longitude": 6.880315,
    "aspect": null,
@@ -20770,9 +21633,9 @@
    "id": "osm-node-711865889",
    "osmType": "node",
    "osmId": 711865889,
-   "category": "venue",
+   "category": "crag",
    "name": "Corna dal Vescov",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.837989,
    "longitude": 10.569125,
    "aspect": null,
@@ -20893,6 +21756,18 @@
    "climbing": "crag",
    "latitude": 45.959029,
    "longitude": 9.456307,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-7292319150",
+   "osmType": "node",
+   "osmId": 7292319150,
+   "category": "point",
+   "name": "Palestra di roccia Corniano",
+   "climbing": null,
+   "latitude": 45.871966,
+   "longitude": 10.965865,
    "aspect": null,
    "details": {}
   },
@@ -21048,9 +21923,9 @@
    "id": "osm-node-7646472242",
    "osmType": "node",
    "osmId": 7646472242,
-   "category": "venue",
+   "category": "crag",
    "name": "T-becco",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.310338,
    "longitude": 9.405628,
    "aspect": null,
@@ -21060,9 +21935,9 @@
    "id": "osm-node-765601126",
    "osmType": "node",
    "osmId": 765601126,
-   "category": "venue",
+   "category": "crag",
    "name": "Parco di arrampicata \"Limarock\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.060789,
    "longitude": 10.925281,
    "aspect": null,
@@ -21072,9 +21947,9 @@
    "id": "osm-node-765601128",
    "osmType": "node",
    "osmId": 765601128,
-   "category": "venue",
+   "category": "crag",
    "name": "Limarò",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.047449,
    "longitude": 10.946136,
    "aspect": null,
@@ -21152,7 +22027,7 @@
      "multipitch"
     ]
    },
-   "crag": "osm-way-513842818",
+   "crag": "osm-node-12175014672",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -21185,9 +22060,9 @@
    "id": "osm-node-7717701503",
    "osmType": "node",
    "osmId": 7717701503,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia Canal del Coren",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.995219,
    "longitude": 9.691832,
    "aspect": null,
@@ -21911,9 +22786,9 @@
    "id": "osm-node-7993340846",
    "osmType": "node",
    "osmId": 7993340846,
-   "category": "venue",
+   "category": "crag",
    "name": "Pera aquila",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.871963,
    "longitude": 8.444512,
    "aspect": null,
@@ -21938,8 +22813,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -21961,8 +22836,8 @@
     "grade": "6b+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -21984,8 +22859,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22007,8 +22882,8 @@
     "grade": "6b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22030,8 +22905,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22053,8 +22928,8 @@
     "grade": "5a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22076,8 +22951,8 @@
     "grade": "5a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22099,8 +22974,8 @@
     "grade": "4c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22122,8 +22997,8 @@
     "grade": "5a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22145,8 +23020,8 @@
     "grade": "5b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22168,8 +23043,8 @@
     "grade": "5b+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22191,8 +23066,8 @@
     "grade": "5b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22214,8 +23089,8 @@
     "grade": "5b+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22237,8 +23112,8 @@
     "grade": "5a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22260,8 +23135,8 @@
     "grade": "3b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22283,8 +23158,8 @@
     "grade": "4b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22306,8 +23181,8 @@
     "grade": "5b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22329,8 +23204,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22352,8 +23227,8 @@
     "grade": "5c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22375,8 +23250,8 @@
     "grade": "5c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22398,8 +23273,8 @@
     "grade": "5c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22421,8 +23296,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22444,8 +23319,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22467,8 +23342,8 @@
     "grade": "6b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22490,8 +23365,8 @@
     "grade": "6c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22512,8 +23387,8 @@
     "bolted": true,
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22534,8 +23409,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22556,8 +23431,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22578,8 +23453,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22600,8 +23475,8 @@
     "grade": "5b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22622,8 +23497,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22644,8 +23519,8 @@
     "grade": "5c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22666,8 +23541,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22688,8 +23563,8 @@
     "grade": "6b+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22710,8 +23585,8 @@
     "grade": "6c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22732,8 +23607,8 @@
     "grade": "5a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22754,8 +23629,8 @@
     "grade": "5c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22776,8 +23651,8 @@
     "grade": "5c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22798,8 +23673,8 @@
     "grade": "5a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22820,8 +23695,8 @@
     "grade": "7a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22842,8 +23717,8 @@
     "grade": "6c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22864,8 +23739,8 @@
     "grade": "6",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22886,8 +23761,8 @@
     "grade": "6",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22908,8 +23783,8 @@
     "grade": "6c+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22930,8 +23805,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22952,8 +23827,8 @@
     "grade": "6a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22974,8 +23849,8 @@
     "grade": "6a+",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -22996,8 +23871,8 @@
     "grade": "6b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -23018,8 +23893,8 @@
     "grade": "5c",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -23040,8 +23915,8 @@
     "grade": "5b",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -23062,8 +23937,8 @@
     "grade": "5a",
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -23083,8 +23958,8 @@
     "bolted": true,
     "pitches": 1
    },
-   "crag": "osm-relation-11740994",
-   "sector": null,
+   "crag": "osm-node-8086028990",
+   "sector": "osm-relation-11740994",
    "linkedBy": "relation"
   },
   {
@@ -23198,11 +24073,11 @@
    "id": "osm-node-8013383355",
    "osmType": "node",
    "osmId": 8013383355,
-   "category": "cliff",
+   "category": "crag",
    "name": "Arco Romano",
-   "climbing": null,
-   "latitude": 46.285782,
-   "longitude": 8.287453,
+   "climbing": "crag",
+   "latitude": 46.285709,
+   "longitude": 8.287404,
    "aspect": null,
    "details": {}
   },
@@ -23288,9 +24163,9 @@
    "id": "osm-node-8059676615",
    "osmType": "node",
    "osmId": 8059676615,
-   "category": "venue",
+   "category": "crag",
    "name": "Muro Scalare Pradasc",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.269636,
    "longitude": 9.878639,
    "aspect": null,
@@ -23415,9 +24290,9 @@
    "id": "osm-node-8075681137",
    "osmType": "node",
    "osmId": 8075681137,
-   "category": "venue",
+   "category": "crag",
    "name": "Bolted walls",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.064179,
    "longitude": 10.925732,
    "aspect": null,
@@ -23486,9 +24361,9 @@
    "id": "osm-node-8086028989",
    "osmType": "node",
    "osmId": 8086028989,
-   "category": "venue",
+   "category": "crag",
    "name": "settore nuovo",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.879279,
    "longitude": 8.636026,
    "aspect": null,
@@ -23498,9 +24373,9 @@
    "id": "osm-node-8086028990",
    "osmType": "node",
    "osmId": 8086028990,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia del Picuz",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.879015,
    "longitude": 8.638128,
    "aspect": null,
@@ -23823,7 +24698,7 @@
      "multipitch"
     ]
    },
-   "crag": "osm-way-513842818",
+   "crag": "osm-node-12172355976",
    "sector": null,
    "linkedBy": "distance"
   },
@@ -23869,11 +24744,47 @@
    "id": "osm-node-8174679488",
    "osmType": "node",
    "osmId": 8174679488,
-   "category": "venue",
+   "category": "crag",
    "name": "Il Bersaglio, Ranzo",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.062484,
    "longitude": 10.931585,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-818876898",
+   "osmType": "node",
+   "osmId": 818876898,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926079,
+   "longitude": 10.717823,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-818876931",
+   "osmType": "node",
+   "osmId": 818876931,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926116,
+   "longitude": 10.717556,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-818877009",
+   "osmType": "node",
+   "osmId": 818877009,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926148,
+   "longitude": 10.717944,
    "aspect": null,
    "details": {}
   },
@@ -23894,6 +24805,114 @@
      "sport"
     ]
    }
+  },
+  {
+   "id": "osm-node-824412040",
+   "osmType": "node",
+   "osmId": 824412040,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462522,
+   "longitude": 7.319954,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412184",
+   "osmType": "node",
+   "osmId": 824412184,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.4626,
+   "longitude": 7.319467,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412435",
+   "osmType": "node",
+   "osmId": 824412435,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462456,
+   "longitude": 7.319682,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412451",
+   "osmType": "node",
+   "osmId": 824412451,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462483,
+   "longitude": 7.319904,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412508",
+   "osmType": "node",
+   "osmId": 824412508,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462511,
+   "longitude": 7.319605,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412553",
+   "osmType": "node",
+   "osmId": 824412553,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462677,
+   "longitude": 7.319422,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412743",
+   "osmType": "node",
+   "osmId": 824412743,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462478,
+   "longitude": 7.319848,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412881",
+   "osmType": "node",
+   "osmId": 824412881,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462721,
+   "longitude": 7.319505,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-824412972",
+   "osmType": "node",
+   "osmId": 824412972,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.462622,
+   "longitude": 7.319871,
+   "aspect": null,
+   "details": {}
   },
   {
    "id": "osm-node-8256086217",
@@ -23933,9 +24952,9 @@
    "id": "osm-node-8372693100",
    "osmType": "node",
    "osmId": 8372693100,
-   "category": "venue",
+   "category": "crag",
    "name": "Ferrata della Balma",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.649222,
    "longitude": 8.01359,
    "aspect": null,
@@ -23945,9 +24964,9 @@
    "id": "osm-node-8372761305",
    "osmType": "node",
    "osmId": 8372761305,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.648097,
    "longitude": 8.020378,
    "aspect": null,
@@ -24086,9 +25105,9 @@
    "id": "osm-node-8599888132",
    "osmType": "node",
    "osmId": 8599888132,
-   "category": "venue",
+   "category": "crag",
    "name": "Balena alta",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.871077,
    "longitude": 8.445372,
    "aspect": null,
@@ -24098,9 +25117,9 @@
    "id": "osm-node-8599888133",
    "osmType": "node",
    "osmId": 8599888133,
-   "category": "venue",
+   "category": "crag",
    "name": "Cascata",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.873403,
    "longitude": 8.445255,
    "aspect": null,
@@ -24280,9 +25299,9 @@
    "id": "osm-node-8734766216",
    "osmType": "node",
    "osmId": 8734766216,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.959002,
    "longitude": 8.512691,
    "aspect": null,
@@ -24301,24 +25320,12 @@
    "details": {}
   },
   {
-   "id": "osm-node-8764466563",
-   "osmType": "node",
-   "osmId": 8764466563,
-   "category": "venue",
-   "name": "Falesia di Frachiamo",
-   "climbing": null,
-   "latitude": 45.421882,
-   "longitude": 7.555294,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-8775794455",
    "osmType": "node",
    "osmId": 8775794455,
-   "category": "venue",
+   "category": "crag",
    "name": "Zia",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.128307,
    "longitude": 7.232018,
    "aspect": null,
@@ -24368,11 +25375,311 @@
    "id": "osm-node-8868707438",
    "osmType": "node",
    "osmId": 8868707438,
-   "category": "venue",
-   "name": "Falesia di Cassano Valcuvia",
-   "climbing": null,
+   "category": "crag",
+   "name": "di Cassano Valcuvia",
+   "climbing": "crag",
    "latitude": 45.925049,
    "longitude": 8.765384,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870934",
+   "osmType": "node",
+   "osmId": 8891870934,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926174,
+   "longitude": 10.717533,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870935",
+   "osmType": "node",
+   "osmId": 8891870935,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926253,
+   "longitude": 10.717422,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870973",
+   "osmType": "node",
+   "osmId": 8891870973,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925058,
+   "longitude": 10.719876,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870974",
+   "osmType": "node",
+   "osmId": 8891870974,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.92498,
+   "longitude": 10.720053,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870975",
+   "osmType": "node",
+   "osmId": 8891870975,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.924966,
+   "longitude": 10.720187,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8891870976",
+   "osmType": "node",
+   "osmId": 8891870976,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.924967,
+   "longitude": 10.720244,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185171",
+   "osmType": "node",
+   "osmId": 8897185171,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926073,
+   "longitude": 10.71768,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185176",
+   "osmType": "node",
+   "osmId": 8897185176,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926062,
+   "longitude": 10.717737,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185177",
+   "osmType": "node",
+   "osmId": 8897185177,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926072,
+   "longitude": 10.717782,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185181",
+   "osmType": "node",
+   "osmId": 8897185181,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926097,
+   "longitude": 10.717628,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185184",
+   "osmType": "node",
+   "osmId": 8897185184,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926105,
+   "longitude": 10.717605,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185188",
+   "osmType": "node",
+   "osmId": 8897185188,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926216,
+   "longitude": 10.717481,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185189",
+   "osmType": "node",
+   "osmId": 8897185189,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926181,
+   "longitude": 10.717369,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185190",
+   "osmType": "node",
+   "osmId": 8897185190,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926197,
+   "longitude": 10.717329,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185191",
+   "osmType": "node",
+   "osmId": 8897185191,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.9262,
+   "longitude": 10.717279,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185192",
+   "osmType": "node",
+   "osmId": 8897185192,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926186,
+   "longitude": 10.717246,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185193",
+   "osmType": "node",
+   "osmId": 8897185193,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926164,
+   "longitude": 10.717237,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185194",
+   "osmType": "node",
+   "osmId": 8897185194,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926129,
+   "longitude": 10.717232,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185195",
+   "osmType": "node",
+   "osmId": 8897185195,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926098,
+   "longitude": 10.717269,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185196",
+   "osmType": "node",
+   "osmId": 8897185196,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926078,
+   "longitude": 10.717309,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185197",
+   "osmType": "node",
+   "osmId": 8897185197,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926069,
+   "longitude": 10.717325,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185198",
+   "osmType": "node",
+   "osmId": 8897185198,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.92606,
+   "longitude": 10.717367,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185199",
+   "osmType": "node",
+   "osmId": 8897185199,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.92606,
+   "longitude": 10.717409,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185200",
+   "osmType": "node",
+   "osmId": 8897185200,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926096,
+   "longitude": 10.717443,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185201",
+   "osmType": "node",
+   "osmId": 8897185201,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926158,
+   "longitude": 10.717401,
    "aspect": null,
    "details": {}
   },
@@ -24385,6 +25692,126 @@
    "climbing": "crag",
    "latitude": 45.926087,
    "longitude": 10.717387,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185214",
+   "osmType": "node",
+   "osmId": 8897185214,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925861,
+   "longitude": 10.718776,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185215",
+   "osmType": "node",
+   "osmId": 8897185215,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925795,
+   "longitude": 10.718815,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897185216",
+   "osmType": "node",
+   "osmId": 8897185216,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925719,
+   "longitude": 10.71887,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189817",
+   "osmType": "node",
+   "osmId": 8897189817,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925598,
+   "longitude": 10.719029,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189818",
+   "osmType": "node",
+   "osmId": 8897189818,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925494,
+   "longitude": 10.719261,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189819",
+   "osmType": "node",
+   "osmId": 8897189819,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925481,
+   "longitude": 10.719374,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189820",
+   "osmType": "node",
+   "osmId": 8897189820,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925446,
+   "longitude": 10.719528,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189840",
+   "osmType": "node",
+   "osmId": 8897189840,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925013,
+   "longitude": 10.719946,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189841",
+   "osmType": "node",
+   "osmId": 8897189841,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.924985,
+   "longitude": 10.720367,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-8897189842",
+   "osmType": "node",
+   "osmId": 8897189842,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925028,
+   "longitude": 10.720445,
    "aspect": null,
    "details": {}
   },
@@ -24432,9 +25859,9 @@
    "id": "osm-node-9019705943",
    "osmType": "node",
    "osmId": 9019705943,
-   "category": "venue",
-   "name": "Falesia Family San Martino",
-   "climbing": null,
+   "category": "crag",
+   "name": "Family San Martino",
+   "climbing": "crag",
    "latitude": 45.927465,
    "longitude": 10.899923,
    "aspect": null,
@@ -24596,9 +26023,9 @@
    "longitude": 10.829366,
    "aspect": null,
    "details": {},
-   "crag": "osm-node-9798755348",
-   "sector": "osm-node-2823294379",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916228",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-9176169531",
@@ -24616,9 +26043,9 @@
    "id": "osm-node-9215554165",
    "osmType": "node",
    "osmId": 9215554165,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra di Bettola",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.991547,
    "longitude": 8.41208,
    "aspect": null,
@@ -24899,6 +26326,366 @@
    "linkedBy": "relation"
   },
   {
+   "id": "osm-node-9268118553",
+   "osmType": "node",
+   "osmId": 9268118553,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118266,
+   "longitude": 7.272996,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118554",
+   "osmType": "node",
+   "osmId": 9268118554,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118248,
+   "longitude": 7.272995,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118555",
+   "osmType": "node",
+   "osmId": 9268118555,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118236,
+   "longitude": 7.273009,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118556",
+   "osmType": "node",
+   "osmId": 9268118556,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118221,
+   "longitude": 7.273029,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118557",
+   "osmType": "node",
+   "osmId": 9268118557,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118201,
+   "longitude": 7.273034,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118558",
+   "osmType": "node",
+   "osmId": 9268118558,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118192,
+   "longitude": 7.273041,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118559",
+   "osmType": "node",
+   "osmId": 9268118559,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118203,
+   "longitude": 7.27307,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118560",
+   "osmType": "node",
+   "osmId": 9268118560,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118221,
+   "longitude": 7.273085,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118561",
+   "osmType": "node",
+   "osmId": 9268118561,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118233,
+   "longitude": 7.273088,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118562",
+   "osmType": "node",
+   "osmId": 9268118562,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118259,
+   "longitude": 7.27306,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118563",
+   "osmType": "node",
+   "osmId": 9268118563,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118273,
+   "longitude": 7.27304,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118564",
+   "osmType": "node",
+   "osmId": 9268118564,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118277,
+   "longitude": 7.273009,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118565",
+   "osmType": "node",
+   "osmId": 9268118565,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118256,
+   "longitude": 7.273187,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118566",
+   "osmType": "node",
+   "osmId": 9268118566,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118243,
+   "longitude": 7.273174,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118567",
+   "osmType": "node",
+   "osmId": 9268118567,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118231,
+   "longitude": 7.273163,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118568",
+   "osmType": "node",
+   "osmId": 9268118568,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118223,
+   "longitude": 7.273152,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118569",
+   "osmType": "node",
+   "osmId": 9268118569,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118213,
+   "longitude": 7.273144,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118570",
+   "osmType": "node",
+   "osmId": 9268118570,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118204,
+   "longitude": 7.273163,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118571",
+   "osmType": "node",
+   "osmId": 9268118571,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118203,
+   "longitude": 7.273184,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118572",
+   "osmType": "node",
+   "osmId": 9268118572,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118211,
+   "longitude": 7.273203,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118573",
+   "osmType": "node",
+   "osmId": 9268118573,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118238,
+   "longitude": 7.273219,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118575",
+   "osmType": "node",
+   "osmId": 9268118575,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118254,
+   "longitude": 7.273205,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118576",
+   "osmType": "node",
+   "osmId": 9268118576,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118261,
+   "longitude": 7.273191,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118577",
+   "osmType": "node",
+   "osmId": 9268118577,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118203,
+   "longitude": 7.273356,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118578",
+   "osmType": "node",
+   "osmId": 9268118578,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118189,
+   "longitude": 7.273367,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118579",
+   "osmType": "node",
+   "osmId": 9268118579,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118189,
+   "longitude": 7.273391,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118580",
+   "osmType": "node",
+   "osmId": 9268118580,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118187,
+   "longitude": 7.273412,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118581",
+   "osmType": "node",
+   "osmId": 9268118581,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.1182,
+   "longitude": 7.273442,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118582",
+   "osmType": "node",
+   "osmId": 9268118582,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118211,
+   "longitude": 7.273424,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9268118583",
+   "osmType": "node",
+   "osmId": 9268118583,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.118217,
+   "longitude": 7.273374,
+   "aspect": null,
+   "details": {}
+  },
+  {
    "id": "osm-node-9272718674",
    "osmType": "node",
    "osmId": 9272718674,
@@ -24978,9 +26765,9 @@
    "id": "osm-node-9429027373",
    "osmType": "node",
    "osmId": 9429027373,
-   "category": "venue",
-   "name": "Falesia di Scilano",
-   "climbing": null,
+   "category": "crag",
+   "name": "di Scilano",
+   "climbing": "crag",
    "latitude": 46.32258,
    "longitude": 9.444982,
    "aspect": null,
@@ -25014,9 +26801,9 @@
    "id": "osm-node-9429027376",
    "osmType": "node",
    "osmId": 9429027376,
-   "category": "venue",
+   "category": "crag",
    "name": "Sasso Bianco",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.307126,
    "longitude": 9.404863,
    "aspect": null,
@@ -25026,9 +26813,9 @@
    "id": "osm-node-9429521481",
    "osmType": "node",
    "osmId": 9429521481,
-   "category": "venue",
+   "category": "crag",
    "name": "Gildo Burgener",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.973641,
    "longitude": 7.959595,
    "aspect": null,
@@ -25038,9 +26825,9 @@
    "id": "osm-node-9429521482",
    "osmType": "node",
    "osmId": 9429521482,
-   "category": "venue",
+   "category": "crag",
    "name": "Luciano Bettineschi",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.973559,
    "longitude": 7.943686,
    "aspect": null,
@@ -25164,9 +26951,9 @@
    "id": "osm-node-9536753690",
    "osmType": "node",
    "osmId": 9536753690,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.325504,
    "longitude": 9.412392,
    "aspect": null,
@@ -25190,9 +26977,9 @@
    "id": "osm-node-9563740982",
    "osmType": "node",
    "osmId": 9563740982,
-   "category": "venue",
+   "category": "crag",
    "name": "Isola di Pasqua",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.814564,
    "longitude": 9.447301,
    "aspect": null,
@@ -25221,6 +27008,270 @@
      "sport"
     ]
    }
+  },
+  {
+   "id": "osm-node-9571853057",
+   "osmType": "node",
+   "osmId": 9571853057,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117861,
+   "longitude": 7.268249,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853058",
+   "osmType": "node",
+   "osmId": 9571853058,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117852,
+   "longitude": 7.268197,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853059",
+   "osmType": "node",
+   "osmId": 9571853059,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117826,
+   "longitude": 7.268173,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853060",
+   "osmType": "node",
+   "osmId": 9571853060,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117801,
+   "longitude": 7.26822,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853061",
+   "osmType": "node",
+   "osmId": 9571853061,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117785,
+   "longitude": 7.268294,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853062",
+   "osmType": "node",
+   "osmId": 9571853062,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117802,
+   "longitude": 7.268418,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853063",
+   "osmType": "node",
+   "osmId": 9571853063,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117831,
+   "longitude": 7.268458,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853064",
+   "osmType": "node",
+   "osmId": 9571853064,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117855,
+   "longitude": 7.268466,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853065",
+   "osmType": "node",
+   "osmId": 9571853065,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117869,
+   "longitude": 7.268406,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9571853066",
+   "osmType": "node",
+   "osmId": 9571853066,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.117865,
+   "longitude": 7.268334,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619872",
+   "osmType": "node",
+   "osmId": 9586619872,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125941,
+   "longitude": 7.250142,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619873",
+   "osmType": "node",
+   "osmId": 9586619873,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125909,
+   "longitude": 7.25011,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619874",
+   "osmType": "node",
+   "osmId": 9586619874,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125847,
+   "longitude": 7.250157,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619875",
+   "osmType": "node",
+   "osmId": 9586619875,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125805,
+   "longitude": 7.250245,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619876",
+   "osmType": "node",
+   "osmId": 9586619876,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125775,
+   "longitude": 7.250321,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619877",
+   "osmType": "node",
+   "osmId": 9586619877,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125787,
+   "longitude": 7.250387,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619878",
+   "osmType": "node",
+   "osmId": 9586619878,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125825,
+   "longitude": 7.250443,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619879",
+   "osmType": "node",
+   "osmId": 9586619879,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125864,
+   "longitude": 7.250487,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619880",
+   "osmType": "node",
+   "osmId": 9586619880,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125897,
+   "longitude": 7.250471,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619881",
+   "osmType": "node",
+   "osmId": 9586619881,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125933,
+   "longitude": 7.250383,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619882",
+   "osmType": "node",
+   "osmId": 9586619882,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125943,
+   "longitude": 7.250224,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9586619883",
+   "osmType": "node",
+   "osmId": 9586619883,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.125952,
+   "longitude": 7.250176,
+   "aspect": null,
+   "details": {}
   },
   {
    "id": "osm-node-959231770",
@@ -25287,17 +27338,17 @@
    "details": {
     "pitches": 11
    },
-   "crag": "osm-node-4187041689",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-9635037341",
    "osmType": "node",
    "osmId": 9635037341,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia dei Ghez",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 46.019813,
    "longitude": 9.28672,
    "aspect": null,
@@ -25357,9 +27408,9 @@
    "id": "osm-node-9734532618",
    "osmType": "node",
    "osmId": 9734532618,
-   "category": "venue",
-   "name": "Via di Chimbo  - 1 x 5A",
-   "climbing": null,
+   "category": "crag",
+   "name": "Via di Chimbo - 1 x 5A",
+   "climbing": "crag",
    "latitude": 45.405147,
    "longitude": 7.532468,
    "aspect": null,
@@ -25369,9 +27420,9 @@
    "id": "osm-node-9743001887",
    "osmType": "node",
    "osmId": 9743001887,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia del Belvedere",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.795835,
    "longitude": 8.025842,
    "aspect": null,
@@ -25381,9 +27432,9 @@
    "id": "osm-node-9743001888",
    "osmType": "node",
    "osmId": 9743001888,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia del Sole",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.795786,
    "longitude": 8.027324,
    "aspect": null,
@@ -25488,26 +27539,14 @@
    "details": {}
   },
   {
-   "id": "osm-node-9798707997",
-   "osmType": "node",
-   "osmId": 9798707997,
-   "category": "crag",
-   "name": "Palestra Regina del Lago",
-   "climbing": "crag",
-   "latitude": 45.864079,
-   "longitude": 10.827383,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-node-9798717408",
    "osmType": "node",
    "osmId": 9798717408,
-   "category": "point",
-   "name": "Regina del Lago- settore A",
-   "climbing": null,
-   "latitude": 45.865177,
-   "longitude": 10.827144,
+   "category": "crag",
+   "name": "Regina del Lago - Settore A",
+   "climbing": "crag",
+   "latitude": 45.864904,
+   "longitude": 10.827551,
    "aspect": null,
    "details": {}
   },
@@ -25540,7 +27579,7 @@
    "osmType": "node",
    "osmId": 9798755348,
    "category": "crag",
-   "name": "Regina del Lago- settore D Piccolo Budda",
+   "name": "Regina del Lago - settore D, Piccolo Budda",
    "climbing": "crag",
    "latitude": 45.863772,
    "longitude": 10.829025,
@@ -25551,9 +27590,9 @@
    "id": "osm-node-9811232419",
    "osmType": "node",
    "osmId": 9811232419,
-   "category": "venue",
-   "name": "Falesia Placche di Baone",
-   "climbing": null,
+   "category": "crag",
+   "name": "Placche di Baone",
+   "climbing": "crag",
    "latitude": 45.924533,
    "longitude": 10.87184,
    "aspect": null,
@@ -25878,13 +27917,16 @@
    "id": "osm-node-9989993765",
    "osmType": "node",
    "osmId": 9989993765,
-   "category": "point",
+   "category": "route",
    "name": "Speranza",
-   "climbing": null,
+   "climbing": "route_top",
    "latitude": 45.991315,
    "longitude": 10.903519,
    "aspect": null,
-   "details": {}
+   "details": {},
+   "crag": "osm-relation-21916235",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-node-9990436222",
@@ -25918,11 +27960,23 @@
    "id": "osm-node-9992391062",
    "osmType": "node",
    "osmId": 9992391062,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia delle Quare",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.777361,
    "longitude": 8.041267,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-node-9994933210",
+   "osmType": "node",
+   "osmId": 9994933210,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926074,
+   "longitude": 10.717436,
    "aspect": null,
    "details": {}
   },
@@ -26023,18 +28077,6 @@
    }
   },
   {
-   "id": "osm-relation-15866267",
-   "osmType": "relation",
-   "osmId": 15866267,
-   "category": "cliff",
-   "name": "Placche Zebrate",
-   "climbing": "area",
-   "latitude": 45.999583,
-   "longitude": 10.918415,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-relation-15866268",
    "osmType": "relation",
    "osmId": 15866268,
@@ -26074,9 +28116,9 @@
    "id": "osm-relation-16235633",
    "osmType": "relation",
    "osmId": 16235633,
-   "category": "venue",
+   "category": "cliff",
    "name": "Val Concei",
-   "climbing": null,
+   "climbing": "area",
    "latitude": 45.92561,
    "longitude": 10.718839,
    "aspect": null,
@@ -26106,7 +28148,7 @@
    "name": "Via Ferrata Rino Pisetta",
    "climbing": "route",
    "latitude": 46.052964,
-   "longitude": 10.950553,
+   "longitude": 10.949924,
    "aspect": null,
    "details": {},
    "crag": null,
@@ -26602,8 +28644,8 @@
    "category": "cliff",
    "name": "Zebrata",
    "climbing": "area",
-   "latitude": 45.998093,
-   "longitude": 10.916766,
+   "latitude": 45.997795,
+   "longitude": 10.919858,
    "aspect": null,
    "details": {}
   },
@@ -26664,6 +28706,126 @@
    "details": {}
   },
   {
+   "id": "osm-relation-21916209",
+   "osmType": "relation",
+   "osmId": 21916209,
+   "category": "cliff",
+   "name": "Terre Alte",
+   "climbing": "area",
+   "latitude": 46.041632,
+   "longitude": 10.941379,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916228",
+   "osmType": "relation",
+   "osmId": 21916228,
+   "category": "crag",
+   "name": "2nd wall",
+   "climbing": "crag",
+   "latitude": 45.863282,
+   "longitude": 10.827894,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916229",
+   "osmType": "relation",
+   "osmId": 21916229,
+   "category": "crag",
+   "name": "1st wall",
+   "climbing": "crag",
+   "latitude": 45.864145,
+   "longitude": 10.825736,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916230",
+   "osmType": "relation",
+   "osmId": 21916230,
+   "category": "cliff",
+   "name": "Regina del Lago",
+   "climbing": "area",
+   "latitude": 45.86476,
+   "longitude": 10.82792,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916235",
+   "osmType": "relation",
+   "osmId": 21916235,
+   "category": "crag",
+   "name": "Monte Brento",
+   "climbing": "crag",
+   "latitude": 45.991061,
+   "longitude": 10.904999,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916259",
+   "osmType": "relation",
+   "osmId": 21916259,
+   "category": "crag",
+   "name": "Transatlatico",
+   "climbing": "crag",
+   "latitude": 46.01372,
+   "longitude": 10.930144,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916260",
+   "osmType": "relation",
+   "osmId": 21916260,
+   "category": "cliff",
+   "name": "Pian dela Paia",
+   "climbing": "area",
+   "latitude": 46.009394,
+   "longitude": 10.926699,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916262",
+   "osmType": "relation",
+   "osmId": 21916262,
+   "category": "cliff",
+   "name": "Pietramurata",
+   "climbing": "area",
+   "latitude": 46.020834,
+   "longitude": 10.935701,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916263",
+   "osmType": "relation",
+   "osmId": 21916263,
+   "category": "crag",
+   "name": "Guardia di Nato",
+   "climbing": "crag",
+   "latitude": 46.022008,
+   "longitude": 10.937403,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-relation-21916302",
+   "osmType": "relation",
+   "osmId": 21916302,
+   "category": "cliff",
+   "name": "Piramide Lakshmi",
+   "climbing": "area",
+   "latitude": 45.972659,
+   "longitude": 10.913133,
+   "aspect": null,
+   "details": {}
+  },
+  {
    "id": "osm-relation-3133709",
    "osmType": "relation",
    "osmId": 3133709,
@@ -26687,18 +28849,6 @@
    "climbing": "area",
    "latitude": 45.228951,
    "longitude": 7.237435,
-   "aspect": null,
-   "details": {}
-  },
-  {
-   "id": "osm-relation-8550552",
-   "osmType": "relation",
-   "osmId": 8550552,
-   "category": "cliff",
-   "name": "Grande Placconata",
-   "climbing": "area",
-   "latitude": 45.996828,
-   "longitude": 10.913312,
    "aspect": null,
    "details": {}
   },
@@ -26768,9 +28918,9 @@
    "id": "osm-way-1004520615",
    "osmType": "way",
    "osmId": 1004520615,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.118235,
    "longitude": 7.273041,
    "aspect": null,
@@ -26780,9 +28930,9 @@
    "id": "osm-way-1004520616",
    "osmType": "way",
    "osmId": 1004520616,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.118232,
    "longitude": 7.273182,
    "aspect": null,
@@ -26792,9 +28942,9 @@
    "id": "osm-way-1004520617",
    "osmType": "way",
    "osmId": 1004520617,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.118202,
    "longitude": 7.273399,
    "aspect": null,
@@ -26827,7 +28977,7 @@
    "osmType": "way",
    "osmId": 1019167198,
    "category": "cliff",
-   "name": "Miroglio - Falesia degli Astigiani",
+   "name": "Falesia degli Astigiani",
    "climbing": null,
    "latitude": 44.265726,
    "longitude": 7.771208,
@@ -26992,9 +29142,9 @@
    "id": "osm-way-1039459192",
    "osmType": "way",
    "osmId": 1039459192,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.117827,
    "longitude": 7.26832,
    "aspect": null,
@@ -27004,9 +29154,9 @@
    "id": "osm-way-1041286448",
    "osmType": "way",
    "osmId": 1041286448,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.125864,
    "longitude": 7.250299,
    "aspect": null,
@@ -27499,22 +29649,10 @@
    "osmType": "way",
    "osmId": 1174009685,
    "category": "other",
-   "name": "Pian dela Paia",
+   "name": "Il dian",
    "climbing": null,
-   "latitude": 46.009383,
+   "latitude": 46.009394,
    "longitude": 10.926699,
-   "aspect": null,
-   "details": {}
-  },
-  {
-   "id": "osm-way-1174010888",
-   "osmType": "way",
-   "osmId": 1174010888,
-   "category": "other",
-   "name": "Transatlantico",
-   "climbing": null,
-   "latitude": 46.014071,
-   "longitude": 10.92983,
    "aspect": null,
    "details": {}
   },
@@ -28534,6 +30672,24 @@
    "details": {}
   },
   {
+   "id": "osm-way-1425767066",
+   "osmType": "way",
+   "osmId": 1425767066,
+   "category": "cliff",
+   "name": "Masone",
+   "climbing": null,
+   "latitude": 45.955855,
+   "longitude": 9.47292,
+   "aspect": null,
+   "details": {
+    "rock": "limestone",
+    "rockIt": "calcare",
+    "styles": [
+     "sport"
+    ]
+   }
+  },
+  {
    "id": "osm-way-1426365986",
    "osmType": "way",
    "osmId": 1426365986,
@@ -28766,18 +30922,6 @@
    }
   },
   {
-   "id": "osm-way-1450221929",
-   "osmType": "way",
-   "osmId": 1450221929,
-   "category": "venue",
-   "name": "Falesia Bellavista",
-   "climbing": null,
-   "latitude": 45.939352,
-   "longitude": 8.704648,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-way-1450221944",
    "osmType": "way",
    "osmId": 1450221944,
@@ -28788,9 +30932,9 @@
    "longitude": 8.705037,
    "aspect": null,
    "details": {},
-   "crag": null,
+   "crag": "osm-node-14356536429",
    "sector": null,
-   "linkedBy": null
+   "linkedBy": "distance"
   },
   {
    "id": "osm-way-1451954218",
@@ -30038,6 +32182,34 @@
    "linkedBy": "relation"
   },
   {
+   "id": "osm-way-1546511293",
+   "osmType": "way",
+   "osmId": 1546511293,
+   "category": "cliff",
+   "name": "Falesia di Civate - La Balconata",
+   "climbing": null,
+   "latitude": 45.828155,
+   "longitude": 9.327753,
+   "aspect": null,
+   "details": {
+    "website": "https://larioclimb.paolo-sonja.net/falesie_lecco/civate/index.html"
+   }
+  },
+  {
+   "id": "osm-way-1546511296",
+   "osmType": "way",
+   "osmId": 1546511296,
+   "category": "cliff",
+   "name": "Falesia di Civate - Settore dei Cinque",
+   "climbing": null,
+   "latitude": 45.827981,
+   "longitude": 9.326298,
+   "aspect": null,
+   "details": {
+    "website": "https://larioclimb.paolo-sonja.net/falesie_lecco/civate/index.html"
+   }
+  },
+  {
    "id": "osm-way-1548591449",
    "osmType": "way",
    "osmId": 1548591449,
@@ -30293,21 +32465,25 @@
    },
    "crag": "osm-relation-21446410",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-way-1566290516",
    "osmType": "way",
    "osmId": 1566290516,
    "category": "route",
-   "name": "Sdc",
+   "name": "Sdc p1-2",
    "climbing": "route",
    "latitude": 45.864922,
    "longitude": 10.827933,
    "aspect": null,
-   "details": {},
-   "crag": "osm-node-9798755347",
-   "sector": "osm-node-2823299117",
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-9798717408",
+   "sector": null,
    "linkedBy": "distance"
   },
   {
@@ -30317,13 +32493,17 @@
    "category": "route",
    "name": "Sdc",
    "climbing": "route",
-   "latitude": 45.8654,
-   "longitude": 10.828723,
+   "latitude": 45.865397,
+   "longitude": 10.828717,
    "aspect": null,
-   "details": {},
-   "crag": "osm-node-9798755347",
-   "sector": "osm-node-2823299117",
-   "linkedBy": "distance"
+   "details": {
+    "styles": [
+     "sport"
+    ]
+   },
+   "crag": "osm-node-9798717408",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-way-1572416205",
@@ -30356,11 +32536,14 @@
    "longitude": 10.82575,
    "aspect": null,
    "details": {
+    "styles": [
+     "sport"
+    ],
     "grade": "6a"
    },
-   "crag": "osm-node-9798755346",
-   "sector": "osm-node-2823309736",
-   "linkedBy": "distance"
+   "crag": "osm-relation-21916229",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-way-1572454697",
@@ -30390,6 +32573,113 @@
    "linkedBy": "distance"
   },
   {
+   "id": "osm-way-1574218460",
+   "osmType": "way",
+   "osmId": 1574218460,
+   "category": "route",
+   "name": null,
+   "climbing": "route",
+   "latitude": 46.29958,
+   "longitude": 9.782813,
+   "aspect": null,
+   "details": {},
+   "crag": null,
+   "sector": null,
+   "linkedBy": null
+  },
+  {
+   "id": "osm-way-1576984387",
+   "osmType": "way",
+   "osmId": 1576984387,
+   "category": "cliff",
+   "name": "Barone rosso",
+   "climbing": null,
+   "latitude": 46.09569,
+   "longitude": 11.144497,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-1584504286",
+   "osmType": "way",
+   "osmId": 1584504286,
+   "category": "cliff",
+   "name": "Falesia Dell'Attico",
+   "climbing": null,
+   "latitude": 44.265812,
+   "longitude": 7.77295,
+   "aspect": null,
+   "details": {
+    "gradeMin": "4",
+    "gradeMax": "6b",
+    "rock": "quartzite",
+    "rockIt": "quarzite",
+    "styles": [
+     "sport",
+     "multipitch"
+    ],
+    "website": "https://www.gulliver.it/itinerari/miroglio-attico-falesia/#main"
+   }
+  },
+  {
+   "id": "osm-way-1584920233",
+   "osmType": "way",
+   "osmId": 1584920233,
+   "category": "crag",
+   "name": "Grande Reset",
+   "climbing": "crag",
+   "latitude": 44.268809,
+   "longitude": 7.76675,
+   "aspect": null,
+   "details": {
+    "rock": "quartzite",
+    "rockIt": "quarzite",
+    "styles": [
+     "sport"
+    ],
+    "website": "https://www.cuneoclimbing.it/new/2024/12/11/miroglio-falesia-grande-reset/"
+   }
+  },
+  {
+   "id": "osm-way-1584920234",
+   "osmType": "way",
+   "osmId": 1584920234,
+   "category": "cliff",
+   "name": "Miroglio - Falesia dei Distretti \"Beppino Avagnina\"",
+   "climbing": null,
+   "latitude": 44.268394,
+   "longitude": 7.768328,
+   "aspect": null,
+   "details": {
+    "rock": "quartzite",
+    "rockIt": "quarzite",
+    "styles": [
+     "sport",
+     "multipitch"
+    ],
+    "website": "https://www.cuneoclimbing.it/relazioni/falesie/miroglio.pdf"
+   }
+  },
+  {
+   "id": "osm-way-1584920239",
+   "osmType": "way",
+   "osmId": 1584920239,
+   "category": "cliff",
+   "name": "Palestra di arrampicata",
+   "climbing": null,
+   "latitude": 44.270275,
+   "longitude": 7.768205,
+   "aspect": null,
+   "details": {
+    "rock": "quartzite",
+    "rockIt": "quarzite",
+    "styles": [
+     "sport",
+     "multipitch"
+    ]
+   }
+  },
+  {
    "id": "osm-way-158753503",
    "osmType": "way",
    "osmId": 158753503,
@@ -30406,6 +32696,25 @@
     "rockIt": "calcare",
     "styles": [
      "sport"
+    ]
+   }
+  },
+  {
+   "id": "osm-way-1592420255",
+   "osmType": "way",
+   "osmId": 1592420255,
+   "category": "cliff",
+   "name": "Palestra di arrampicata",
+   "climbing": null,
+   "latitude": 44.269815,
+   "longitude": 7.768336,
+   "aspect": null,
+   "details": {
+    "rock": "quartzite",
+    "rockIt": "quarzite",
+    "styles": [
+     "sport",
+     "multipitch"
     ]
    }
   },
@@ -30791,7 +33100,7 @@
    "aspect": null,
    "details": {
     "gradeMin": "6b",
-    "gradeMax": "8a",
+    "gradeMax": "7b+",
     "rock": "limestone",
     "rockIt": "calcare",
     "styles": [
@@ -30855,8 +33164,8 @@
    "category": "venue",
    "name": "Palestra artificiale di arrampicata",
    "climbing": null,
-   "latitude": 44.437838,
-   "longitude": 7.372771,
+   "latitude": 44.437847,
+   "longitude": 7.372787,
    "aspect": null,
    "details": {}
   },
@@ -30914,18 +33223,6 @@
    "climbing": "crag",
    "latitude": 45.828395,
    "longitude": 9.204405,
-   "aspect": null,
-   "details": {}
-  },
-  {
-   "id": "osm-way-202336823",
-   "osmType": "way",
-   "osmId": 202336823,
-   "category": "crag",
-   "name": "Red Point Wall",
-   "climbing": "crag",
-   "latitude": 45.944457,
-   "longitude": 10.892293,
    "aspect": null,
    "details": {}
   },
@@ -31722,8 +34019,8 @@
    "category": "venue",
    "name": null,
    "climbing": null,
-   "latitude": 45.516021,
-   "longitude": 9.222503,
+   "latitude": 45.516038,
+   "longitude": 9.222504,
    "aspect": null,
    "details": {}
   },
@@ -31771,6 +34068,24 @@
    "longitude": 10.878756,
    "aspect": null,
    "details": {}
+  },
+  {
+   "id": "osm-way-343876764",
+   "osmType": "way",
+   "osmId": 343876764,
+   "category": "route",
+   "name": "Via Boomerang",
+   "climbing": "route",
+   "latitude": 45.991061,
+   "longitude": 10.905247,
+   "aspect": null,
+   "details": {
+    "length": 900,
+    "pitches": 20
+   },
+   "crag": "osm-relation-21916235",
+   "sector": null,
+   "linkedBy": "relation"
   },
   {
    "id": "osm-way-346382657",
@@ -32285,9 +34600,9 @@
    "id": "osm-way-374982416",
    "osmType": "way",
    "osmId": 374982416,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia \"Pagliaccetti\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.964461,
    "longitude": 9.746641,
    "aspect": null,
@@ -32300,9 +34615,9 @@
    "id": "osm-way-374982417",
    "osmType": "way",
    "osmId": 374982417,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia \"Totem\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.964518,
    "longitude": 9.74631,
    "aspect": null,
@@ -32315,9 +34630,9 @@
    "id": "osm-way-374982418",
    "osmType": "way",
    "osmId": 374982418,
-   "category": "venue",
+   "category": "crag",
    "name": "Falesia \"Omonimi\"",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.964609,
    "longitude": 9.745899,
    "aspect": null,
@@ -32814,26 +35129,6 @@
    }
   },
   {
-   "id": "osm-way-391571405",
-   "osmType": "way",
-   "osmId": 391571405,
-   "category": "cliff",
-   "name": "Miroglio - Falesia dei Distretti \"Beppino Avagnina\"",
-   "climbing": null,
-   "latitude": 44.26861,
-   "longitude": 7.767431,
-   "aspect": null,
-   "details": {
-    "rock": "quartzite",
-    "rockIt": "quarzite",
-    "styles": [
-     "sport",
-     "multipitch"
-    ],
-    "website": "https://www.cuneoclimbing.it/relazioni/falesie/miroglio.pdf"
-   }
-  },
-  {
    "id": "osm-way-392154617",
    "osmType": "way",
    "osmId": 392154617,
@@ -33092,9 +35387,9 @@
     ],
     "pitches": 9
    },
-   "crag": "osm-node-4187041689",
+   "crag": "osm-relation-21916302",
    "sector": null,
-   "linkedBy": "distance"
+   "linkedBy": "relation"
   },
   {
    "id": "osm-way-419955514",
@@ -33699,18 +35994,6 @@
    }
   },
   {
-   "id": "osm-way-472055425",
-   "osmType": "way",
-   "osmId": 472055425,
-   "category": "venue",
-   "name": null,
-   "climbing": null,
-   "latitude": 45.515883,
-   "longitude": 9.222975,
-   "aspect": null,
-   "details": {}
-  },
-  {
    "id": "osm-way-479933677",
    "osmType": "way",
    "osmId": 479933677,
@@ -33868,9 +36151,9 @@
    "id": "osm-way-506441453",
    "osmType": "way",
    "osmId": 506441453,
-   "category": "venue",
+   "category": "crag",
    "name": "Parco Avventura in Pineta",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.880942,
    "longitude": 9.919862,
    "aspect": null,
@@ -34209,13 +36492,28 @@
    "category": "route",
    "name": null,
    "climbing": "route",
-   "latitude": 46.463414,
-   "longitude": 11.629109,
+   "latitude": 46.463241,
+   "longitude": 11.628975,
    "aspect": null,
    "details": {},
    "crag": null,
    "sector": null,
    "linkedBy": null
+  },
+  {
+   "id": "osm-way-612391517",
+   "osmType": "way",
+   "osmId": 612391517,
+   "category": "route",
+   "name": null,
+   "climbing": "route",
+   "latitude": 46.46006,
+   "longitude": 11.624208,
+   "aspect": null,
+   "details": {},
+   "crag": "osm-relation-21452524",
+   "sector": null,
+   "linkedBy": "distance"
   },
   {
    "id": "osm-way-621411749",
@@ -34778,9 +37076,9 @@
    "id": "osm-way-68567285",
    "osmType": "way",
    "osmId": 68567285,
-   "category": "venue",
+   "category": "crag",
    "name": "Palestra d'arrampicata",
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.462589,
    "longitude": 7.319688,
    "aspect": null,
@@ -35141,8 +37439,8 @@
    "category": "cliff",
    "name": "Klettergarten Kofler zwischen den Wänden",
    "climbing": null,
-   "latitude": 46.922401,
-   "longitude": 12.00087,
+   "latitude": 46.922432,
+   "longitude": 12.000928,
    "aspect": null,
    "details": {}
   },
@@ -35236,9 +37534,9 @@
    "id": "osm-way-715875450",
    "osmType": "way",
    "osmId": 715875450,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961642,
    "longitude": 9.735881,
    "aspect": null,
@@ -35248,9 +37546,9 @@
    "id": "osm-way-715875451",
    "osmType": "way",
    "osmId": 715875451,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961216,
    "longitude": 9.735467,
    "aspect": null,
@@ -35260,9 +37558,9 @@
    "id": "osm-way-715875452",
    "osmType": "way",
    "osmId": 715875452,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961482,
    "longitude": 9.735377,
    "aspect": null,
@@ -35272,9 +37570,9 @@
    "id": "osm-way-715875453",
    "osmType": "way",
    "osmId": 715875453,
-   "category": "venue",
+   "category": "other",
    "name": null,
-   "climbing": null,
+   "climbing": "crag",
    "latitude": 45.961241,
    "longitude": 9.736616,
    "aspect": null,
@@ -36450,6 +38748,66 @@
    "climbing": null,
    "latitude": 45.735849,
    "longitude": 10.13885,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-961830137",
+   "osmType": "way",
+   "osmId": 961830137,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926105,
+   "longitude": 10.71775,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-961830141",
+   "osmType": "way",
+   "osmId": 961830141,
+   "category": "crag",
+   "name": "Pizzocol",
+   "climbing": "crag",
+   "latitude": 45.92613,
+   "longitude": 10.717338,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-961830142",
+   "osmType": "way",
+   "osmId": 961830142,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.926185,
+   "longitude": 10.717489,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-961830146",
+   "osmType": "way",
+   "osmId": 961830146,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925653,
+   "longitude": 10.719152,
+   "aspect": null,
+   "details": {}
+  },
+  {
+   "id": "osm-way-961830149",
+   "osmType": "way",
+   "osmId": 961830149,
+   "category": "other",
+   "name": null,
+   "climbing": "crag",
+   "latitude": 45.925012,
+   "longitude": 10.720161,
    "aspect": null,
    "details": {}
   },

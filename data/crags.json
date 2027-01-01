@@ -19,6 +19,34 @@
       "municipality": "Madruzzo"
     },
     {
+      "id": "osm-relation-21916229",
+      "name": "1st wall",
+      "latitude": 45.864145,
+      "longitude": 10.825736,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916229",
+      "details": {},
+      "elevation": 342,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Ledro"
+    },
+    {
+      "id": "osm-relation-21916228",
+      "name": "2nd wall",
+      "latitude": 45.863282,
+      "longitude": 10.827894,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916228",
+      "details": {},
+      "elevation": 341,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Ledro"
+    },
+    {
       "id": "osm-node-11307731634",
       "name": "A: Formica",
       "latitude": 46.046103,
@@ -31,6 +59,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Tre Ville"
+    },
+    {
+      "id": "osm-node-4895732825",
+      "name": "Abissi",
+      "latitude": 45.930076,
+      "longitude": 10.903821,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4895732825",
+      "details": {},
+      "elevation": 263,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Arco"
     },
     {
       "id": "osm-node-14280793495",
@@ -169,8 +211,8 @@
     {
       "id": "osm-node-8013383355",
       "name": "Arco Romano",
-      "latitude": 46.285782,
-      "longitude": 8.287453,
+      "latitude": 46.285709,
+      "longitude": 8.287404,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/8013383355",
       "details": {},
@@ -235,6 +277,20 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-6432886287",
+      "name": "Arrampicata di Comano",
+      "latitude": 46.03771,
+      "longitude": 10.902533,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6432886287",
+      "details": {},
+      "elevation": 810,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Comano Terme"
     },
     {
       "id": "osm-node-12401060406",
@@ -399,13 +455,16 @@
       "municipality": "Bormio"
     },
     {
-      "id": "osm-way-818012359",
+      "id": "osm-node-8599888132",
       "name": "Balena alta",
-      "latitude": 45.87109,
-      "longitude": 8.44534,
+      "latitude": 45.871077,
+      "longitude": 8.445372,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/818012359",
+      "sourceUrl": "https://www.openstreetmap.org/node/8599888132",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/818012359"
+      ],
       "elevation": 1301,
       "region": "Piemonte",
       "province": "Verbano-Cusio-Ossola",
@@ -413,13 +472,16 @@
       "municipality": "Omegna"
     },
     {
-      "id": "osm-way-818012362",
+      "id": "osm-node-6354877534",
       "name": "Balena bassa",
-      "latitude": 45.871643,
-      "longitude": 8.445067,
+      "latitude": 45.871639,
+      "longitude": 8.445137,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/818012362",
+      "sourceUrl": "https://www.openstreetmap.org/node/6354877534",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/818012362"
+      ],
       "elevation": 1301,
       "region": "Piemonte",
       "province": "Verbano-Cusio-Ossola",
@@ -489,6 +551,20 @@
       "provinceCode": "TO"
     },
     {
+      "id": "osm-way-1576984387",
+      "name": "Barone rosso",
+      "latitude": 46.09569,
+      "longitude": 11.144497,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/1576984387",
+      "details": {},
+      "elevation": 945,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Trento"
+    },
+    {
       "id": "osm-node-14258457897",
       "name": "Bassifondi",
       "latitude": 46.043507,
@@ -505,6 +581,40 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Madruzzo"
+    },
+    {
+      "id": "osm-node-6103356415",
+      "name": "Bassilandia",
+      "latitude": 46.055593,
+      "longitude": 10.959911,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6103356415",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ]
+      },
+      "elevation": 433,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
+    },
+    {
+      "id": "osm-node-1739484467",
+      "name": "Bastionata del Lago (On The Road)",
+      "latitude": 45.875921,
+      "longitude": 9.377553,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/1739484467",
+      "details": {},
+      "elevation": 409,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
     },
     {
       "id": "osm-way-1174013434",
@@ -545,6 +655,20 @@
       "provinceCode": "CN",
       "municipality": "Vernante",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-14356536429",
+      "name": "Bellavista",
+      "latitude": 45.939392,
+      "longitude": 8.70469,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14356536429",
+      "details": {},
+      "elevation": 636,
+      "region": "Lombardia",
+      "province": "Varese",
+      "provinceCode": "VA",
+      "municipality": "Castelveccana"
     },
     {
       "id": "osm-node-14321775764",
@@ -795,6 +919,20 @@
       "municipality": "Anzola d'Ossola"
     },
     {
+      "id": "osm-node-8075681137",
+      "name": "Bolted walls",
+      "latitude": 46.064179,
+      "longitude": 10.925732,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8075681137",
+      "details": {},
+      "elevation": 627,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "San Lorenzo Dorsino"
+    },
+    {
       "id": "osm-node-6735355902",
       "name": "Borgoratto",
       "latitude": 45.984598,
@@ -834,6 +972,24 @@
       "details": {},
       "elevation": 1252,
       "municipality": "Usseglio",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-14319824511",
+      "name": "Bouscas",
+      "latitude": 44.811197,
+      "longitude": 7.144975,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14319824511",
+      "details": {
+        "styles": [
+          "sport"
+        ]
+      },
+      "elevation": 822,
+      "municipality": "Villar Pellice",
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
@@ -989,6 +1145,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Vallelaghi"
+    },
+    {
+      "id": "osm-node-11928512955",
+      "name": "California",
+      "latitude": 45.377162,
+      "longitude": 7.209702,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/11928512955",
+      "details": {},
+      "elevation": 1553,
+      "municipality": "Groscavallo",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-node-4498519643",
@@ -1257,6 +1427,23 @@
       "provinceCode": "VC"
     },
     {
+      "id": "osm-node-8599888133",
+      "name": "Cascata",
+      "latitude": 45.873403,
+      "longitude": 8.445255,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8599888133",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/818012358"
+      ],
+      "elevation": 1301,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Omegna"
+    },
+    {
       "id": "osm-way-1540052292",
       "name": "Cascata",
       "latitude": 46.284069,
@@ -1276,20 +1463,6 @@
       "province": "Verbano-Cusio-Ossola",
       "provinceCode": "VB",
       "municipality": "Baceno"
-    },
-    {
-      "id": "osm-way-818012358",
-      "name": "Cascata",
-      "latitude": 45.873426,
-      "longitude": 8.445307,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/818012358",
-      "details": {},
-      "elevation": 1301,
-      "region": "Piemonte",
-      "province": "Verbano-Cusio-Ossola",
-      "provinceCode": "VB",
-      "municipality": "Omegna"
     },
     {
       "id": "osm-node-9253925708",
@@ -1529,6 +1702,46 @@
       "municipality": "Stenico"
     },
     {
+      "id": "osm-node-6774795675",
+      "name": "Cimbergo",
+      "latitude": 46.025521,
+      "longitude": 10.355324,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6774795675",
+      "details": {
+        "gradeMin": "6b",
+        "gradeMax": "7b+",
+        "styles": [
+          "sport"
+        ],
+        "bolted": true,
+        "rock": "granite",
+        "rockIt": "granito"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/423220237",
+        "https://www.openstreetmap.org/way/423004800",
+        "https://www.openstreetmap.org/way/423004802",
+        "https://www.openstreetmap.org/way/423220238",
+        "https://www.openstreetmap.org/way/423220239",
+        "https://www.openstreetmap.org/way/423220240",
+        "https://www.openstreetmap.org/way/423220241"
+      ],
+      "sectors": [
+        "osm-way-423004800",
+        "osm-way-423004802",
+        "osm-way-423220238",
+        "osm-way-423220239",
+        "osm-way-423220240",
+        "osm-way-423220241"
+      ],
+      "elevation": 664,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Cimbergo"
+    },
+    {
       "id": "osm-node-13196444259",
       "name": "Cimitero delle Felci - Roc Carà",
       "latitude": 45.351206,
@@ -1541,6 +1754,34 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-13261022933",
+      "name": "Cividate 2/C",
+      "latitude": 45.939142,
+      "longitude": 10.249588,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13261022933",
+      "details": {},
+      "elevation": 304,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
+    },
+    {
+      "id": "osm-node-4730835782",
+      "name": "Cividate Camuno",
+      "latitude": 45.940912,
+      "longitude": 10.252575,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4730835782",
+      "details": {},
+      "elevation": 386,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
     },
     {
       "id": "osm-way-512295660",
@@ -1626,6 +1867,22 @@
       "province": "Bergamo",
       "provinceCode": "BG",
       "municipality": "Cornalba"
+    },
+    {
+      "id": "osm-node-711865889",
+      "name": "Corna dal Vescov",
+      "latitude": 45.837989,
+      "longitude": 10.569125,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/711865889",
+      "details": {
+        "website": "https://www.caisatstoro.it/index.php/strumenti/palestra-corna-del-vescov"
+      },
+      "elevation": 468,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Storo"
     },
     {
       "id": "osm-way-226999713",
@@ -1749,6 +2006,20 @@
       "municipality": "Vestone"
     },
     {
+      "id": "osm-node-13261022965",
+      "name": "Corno Gas",
+      "latitude": 45.894694,
+      "longitude": 10.203831,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13261022965",
+      "details": {},
+      "elevation": 288,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Darfo Boario Terme"
+    },
+    {
       "id": "osm-node-12068677095",
       "name": "Crap de la Tureglia",
       "latitude": 46.429202,
@@ -1761,6 +2032,20 @@
       "province": "Sondrio",
       "provinceCode": "SO",
       "municipality": "Valdisotto"
+    },
+    {
+      "id": "osm-node-10745315921",
+      "name": "Crazy Crack",
+      "latitude": 46.311921,
+      "longitude": 9.403113,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10745315921",
+      "details": {},
+      "elevation": 409,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Prata Camportaccio"
     },
     {
       "id": "osm-node-13184333727",
@@ -1890,11 +2175,42 @@
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/14258615463",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/relation/21916209"
+      ],
       "elevation": 627,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Madruzzo"
+    },
+    {
+      "id": "osm-node-8868707438",
+      "name": "di Cassano Valcuvia",
+      "latitude": 45.925049,
+      "longitude": 8.765384,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8868707438",
+      "details": {},
+      "elevation": 307,
+      "region": "Lombardia",
+      "province": "Varese",
+      "provinceCode": "VA",
+      "municipality": "Cassano Valcuvia"
+    },
+    {
+      "id": "osm-node-9429027373",
+      "name": "di Scilano",
+      "latitude": 46.32258,
+      "longitude": 9.444982,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9429027373",
+      "details": {},
+      "elevation": 448,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Piuro"
     },
     {
       "id": "osm-node-2888957867",
@@ -1916,11 +2232,7 @@
         "website": "http://larioclimb.paolo-sonja.net/falesie_lecco/discoteca/index.html"
       },
       "alsoMapped": [
-        "https://www.openstreetmap.org/way/837566148",
-        "https://www.openstreetmap.org/node/1739484467"
-      ],
-      "sectors": [
-        "osm-node-1739484467"
+        "https://www.openstreetmap.org/way/837566148"
       ],
       "elevation": 263,
       "region": "Lombardia",
@@ -1996,6 +2308,20 @@
       "municipality": "Dobbiaco"
     },
     {
+      "id": "osm-node-6774794501",
+      "name": "Ecomostro",
+      "latitude": 46.029753,
+      "longitude": 10.356969,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6774794501",
+      "details": {},
+      "elevation": 584,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Cimbergo"
+    },
+    {
       "id": "osm-node-14279275135",
       "name": "Eremo di San Paolo",
       "latitude": 45.944652,
@@ -2051,6 +2377,9 @@
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/3810570576",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/relation/16235633"
+      ],
       "elevation": 1011,
       "province": "Trento",
       "provinceCode": "TN",
@@ -2133,13 +2462,33 @@
       "municipality": "Pergine Valsugana"
     },
     {
+      "id": "osm-node-7101145661",
+      "name": "Falesia \"la Costa\"",
+      "latitude": 45.072452,
+      "longitude": 6.880315,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/7101145661",
+      "details": {},
+      "elevation": 1103,
+      "municipality": "Salbertrand",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-node-3757612224",
       "name": "Falesia \"Omonimi\"",
       "latitude": 45.964609,
       "longitude": 9.745775,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/3757612224",
-      "details": {},
+      "details": {
+        "gradeMin": "5c",
+        "gradeMax": "6c"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/374982418"
+      ],
       "elevation": 1175,
       "region": "Lombardia",
       "province": "Bergamo",
@@ -2153,8 +2502,28 @@
       "longitude": 9.74665,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/3757609511",
-      "details": {},
+      "details": {
+        "gradeMin": "5c",
+        "gradeMax": "6c"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/374982416"
+      ],
       "elevation": 1222,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Roncobello"
+    },
+    {
+      "id": "osm-node-3898559961",
+      "name": "Falesia \"Porta delle Cornacchie\"",
+      "latitude": 45.961236,
+      "longitude": 9.735491,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3898559961",
+      "details": {},
+      "elevation": 1050,
       "region": "Lombardia",
       "province": "Bergamo",
       "provinceCode": "BG",
@@ -2181,7 +2550,13 @@
       "longitude": 9.746196,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/3757612208",
-      "details": {},
+      "details": {
+        "gradeMin": "5a",
+        "gradeMax": "6c"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/374982417"
+      ],
       "elevation": 1222,
       "region": "Lombardia",
       "province": "Bergamo",
@@ -2201,6 +2576,20 @@
       "province": "Bolzano",
       "provinceCode": "BZ",
       "municipality": "Bolzano"
+    },
+    {
+      "id": "osm-node-12890702346",
+      "name": "Falesia - San Martino",
+      "latitude": 45.170601,
+      "longitude": 7.002478,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12890702346",
+      "details": {},
+      "elevation": 1202,
+      "municipality": "Venaus",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-way-374841914",
@@ -2489,6 +2878,27 @@
       "municipality": "Trento"
     },
     {
+      "id": "osm-node-7717701503",
+      "name": "Falesia Canal del Coren",
+      "latitude": 45.995219,
+      "longitude": 9.691832,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/7717701503",
+      "details": {
+        "gradeMin": "5b",
+        "gradeMax": "7b",
+        "gradeMean": "6a",
+        "routes": 10,
+        "rock": "limestone",
+        "rockIt": "calcare"
+      },
+      "elevation": 1052,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Piazzatorre"
+    },
+    {
       "id": "osm-node-11147710677",
       "name": "Falesia Carbonera",
       "latitude": 45.972696,
@@ -2567,27 +2977,6 @@
       "provinceCode": "TO"
     },
     {
-      "id": "osm-way-235311109",
-      "name": "Falesia Cividate 1",
-      "latitude": 45.940768,
-      "longitude": 10.252637,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/235311109",
-      "details": {
-        "rock": "limestone",
-        "rockIt": "calcare",
-        "styles": [
-          "sport"
-        ],
-        "bolted": true
-      },
-      "elevation": 299,
-      "region": "Lombardia",
-      "province": "Brescia",
-      "provinceCode": "BS",
-      "municipality": "Piancogno"
-    },
-    {
       "id": "osm-node-13009121754",
       "name": "Falesia Col Rodella",
       "latitude": 46.494824,
@@ -2600,6 +2989,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Campitello di Fassa"
+    },
+    {
+      "id": "osm-node-6380885157",
+      "name": "Falesia Cola Grant",
+      "latitude": 45.938116,
+      "longitude": 11.115278,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6380885157",
+      "details": {},
+      "elevation": 337,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Besenello"
     },
     {
       "id": "osm-node-2433713312",
@@ -2634,24 +3037,6 @@
       "provinceCode": "CN",
       "municipality": "Vinadio",
       "region": "Piemonte"
-    },
-    {
-      "id": "osm-node-11500068407",
-      "name": "Falesia Colloro",
-      "latitude": 46.009241,
-      "longitude": 8.313654,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/11500068407",
-      "details": {
-        "styles": [
-          "sport"
-        ]
-      },
-      "elevation": 647,
-      "region": "Piemonte",
-      "province": "Verbano-Cusio-Ossola",
-      "provinceCode": "VB",
-      "municipality": "Premosello-Chiovenda"
     },
     {
       "id": "osm-way-1056254032",
@@ -2893,6 +3278,28 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-way-1019167198",
+      "name": "Falesia degli Astigiani",
+      "latitude": 44.265726,
+      "longitude": 7.771208,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/1019167198",
+      "details": {
+        "rock": "quartzite",
+        "rockIt": "quarzite",
+        "styles": [
+          "sport",
+          "multipitch"
+        ],
+        "website": "https://www.cuneoclimbing.it/relazioni/falesie/frabosa_lockdown.pdf"
+      },
+      "elevation": 1219,
+      "province": "Cuneo",
+      "provinceCode": "CN",
+      "municipality": "Frabosa Sottana",
+      "region": "Piemonte"
+    },
+    {
       "id": "osm-node-12631268408",
       "name": "Falesia Dei Barchi",
       "latitude": 44.157318,
@@ -2912,6 +3319,22 @@
       "provinceCode": "CN",
       "municipality": "Ormea",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-9635037341",
+      "name": "Falesia dei Ghez",
+      "latitude": 46.019813,
+      "longitude": 9.28672,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9635037341",
+      "details": {
+        "website": "http://larioclimb.paolo-sonja.net/falesie_lecco/varenna/index.html"
+      },
+      "elevation": 197,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Perledo"
     },
     {
       "id": "osm-way-332572974",
@@ -2942,6 +3365,42 @@
       "provinceCode": "TO"
     },
     {
+      "id": "osm-node-14062087805",
+      "name": "Falesia dei Lupi - Settore Ponte",
+      "latitude": 45.100665,
+      "longitude": 6.938278,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14062087805",
+      "details": {
+        "gradeMin": "3a",
+        "gradeMax": "6c",
+        "routes": 16
+      },
+      "elevation": 855,
+      "municipality": "Exilles",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-14058633105",
+      "name": "Falesia dei Lupi - Settore Scuola",
+      "latitude": 45.100127,
+      "longitude": 6.936268,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14058633105",
+      "details": {
+        "gradeMin": "3c",
+        "gradeMax": "6a",
+        "routes": 19
+      },
+      "elevation": 857,
+      "municipality": "Exilles",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-way-1030779546",
       "name": "Falesia dei Tre Mon",
       "latitude": 44.303729,
@@ -2963,6 +3422,20 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-14451942541",
+      "name": "Falesia del 50° Scuola PierSandro Muzio - CAI Chivasso",
+      "latitude": 45.566116,
+      "longitude": 7.84916,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14451942541",
+      "details": {},
+      "elevation": 1203,
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO",
+      "municipality": "Settimo Vittone"
+    },
+    {
       "id": "osm-node-8913985417",
       "name": "Falesia del Balabiott",
       "latitude": 45.901946,
@@ -2979,6 +3452,20 @@
       "province": "Lecco",
       "provinceCode": "LC",
       "municipality": "Ballabio"
+    },
+    {
+      "id": "osm-node-9743001887",
+      "name": "Falesia del Belvedere",
+      "latitude": 45.795835,
+      "longitude": 8.025842,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9743001887",
+      "details": {},
+      "elevation": 1072,
+      "region": "Piemonte",
+      "municipality": "Campertogno",
+      "province": "Vercelli",
+      "provinceCode": "VC"
     },
     {
       "id": "osm-node-14030990596",
@@ -3361,14 +3848,20 @@
       "municipality": "Portula"
     },
     {
-      "id": "osm-relation-11740994",
+      "id": "osm-node-8086028990",
       "name": "Falesia del Picuz",
-      "latitude": 45.879162,
-      "longitude": 8.637272,
+      "latitude": 45.879015,
+      "longitude": 8.638128,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/relation/11740994",
+      "sourceUrl": "https://www.openstreetmap.org/node/8086028990",
       "details": {},
-      "elevation": 457,
+      "alsoMapped": [
+        "https://www.openstreetmap.org/relation/11740994"
+      ],
+      "sectors": [
+        "osm-relation-11740994"
+      ],
+      "elevation": 416,
       "region": "Lombardia",
       "province": "Varese",
       "provinceCode": "VA",
@@ -3576,6 +4069,20 @@
       "municipality": "Peglio"
     },
     {
+      "id": "osm-node-9743001888",
+      "name": "Falesia del Sole",
+      "latitude": 45.795786,
+      "longitude": 8.027324,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9743001888",
+      "details": {},
+      "elevation": 1025,
+      "region": "Piemonte",
+      "municipality": "Campertogno",
+      "province": "Vercelli",
+      "provinceCode": "VC"
+    },
+    {
       "id": "osm-way-201832117",
       "name": "Falesia del Tramonto",
       "latitude": 45.828395,
@@ -3618,6 +4125,30 @@
       "province": "Bergamo",
       "provinceCode": "BG",
       "municipality": "Colere"
+    },
+    {
+      "id": "osm-way-1584504286",
+      "name": "Falesia Dell'Attico",
+      "latitude": 44.265812,
+      "longitude": 7.77295,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/1584504286",
+      "details": {
+        "gradeMin": "4",
+        "gradeMax": "6b",
+        "rock": "quartzite",
+        "rockIt": "quarzite",
+        "styles": [
+          "sport",
+          "multipitch"
+        ],
+        "website": "https://www.gulliver.it/itinerari/miroglio-attico-falesia/#main"
+      },
+      "elevation": 1299,
+      "province": "Cuneo",
+      "provinceCode": "CN",
+      "municipality": "Frabosa Sottana",
+      "region": "Piemonte"
     },
     {
       "id": "osm-node-5087441239",
@@ -3798,6 +4329,52 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-4498737379",
+      "name": "Falesia della Vela - Settore A",
+      "latitude": 46.087875,
+      "longitude": 11.093967,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4498737379",
+      "details": {},
+      "elevation": 231,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Trento"
+    },
+    {
+      "id": "osm-node-2437406131",
+      "name": "Falesia della Vela - Settore B",
+      "latitude": 46.091704,
+      "longitude": 11.091761,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2437406131",
+      "details": {},
+      "elevation": 206,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Trento"
+    },
+    {
+      "id": "osm-node-12465615439",
+      "name": "Falesia delle Finiere",
+      "latitude": 45.114584,
+      "longitude": 6.965034,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12465615439",
+      "details": {
+        "gradeMin": "4a",
+        "gradeMax": "7b+",
+        "routes": 17
+      },
+      "elevation": 762,
+      "municipality": "Chiomonte",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-node-11649196321",
       "name": "Falesia delle Gare",
       "latitude": 45.367549,
@@ -3848,6 +4425,20 @@
       "province": "Como",
       "provinceCode": "CO",
       "municipality": "Erba"
+    },
+    {
+      "id": "osm-node-9992391062",
+      "name": "Falesia delle Quare",
+      "latitude": 45.777361,
+      "longitude": 8.041267,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9992391062",
+      "details": {},
+      "elevation": 856,
+      "region": "Piemonte",
+      "municipality": "Piode",
+      "province": "Vercelli",
+      "provinceCode": "VC"
     },
     {
       "id": "osm-way-1532392640",
@@ -4062,24 +4653,41 @@
     },
     {
       "id": "osm-node-3311820205",
-      "name": "Falesia di Brembilla",
+      "name": "Falesia di Brembilla (Settore Camos)",
       "latitude": 45.840119,
       "longitude": 9.611418,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/3311820205",
       "details": {},
-      "alsoMapped": [
-        "https://www.openstreetmap.org/node/3311820198",
-        "https://www.openstreetmap.org/node/3496660985",
-        "https://www.openstreetmap.org/node/4432155793"
-      ],
-      "sectors": [
-        "osm-node-3311820205",
-        "osm-node-3311820198",
-        "osm-node-3496660985",
-        "osm-node-4432155793"
-      ],
       "elevation": 1076,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Val Brembilla"
+    },
+    {
+      "id": "osm-node-3311820198",
+      "name": "Falesia di Brembilla (Settore Lucertole)",
+      "latitude": 45.839983,
+      "longitude": 9.611998,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3311820198",
+      "details": {},
+      "elevation": 1080,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Val Brembilla"
+    },
+    {
+      "id": "osm-node-3496660985",
+      "name": "Falesia di Brembilla (Settore Stretching)",
+      "latitude": 45.839965,
+      "longitude": 9.613275,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3496660985",
+      "details": {},
+      "elevation": 1095,
       "region": "Lombardia",
       "province": "Bergamo",
       "provinceCode": "BG",
@@ -4289,46 +4897,6 @@
       "municipality": "Lavenone"
     },
     {
-      "id": "osm-way-423004800",
-      "name": "Falesia di Cimbergo",
-      "latitude": 46.026092,
-      "longitude": 10.355911,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/423004800",
-      "details": {
-        "gradeMin": "5a",
-        "gradeMax": "8c+",
-        "styles": [
-          "sport"
-        ],
-        "bolted": true,
-        "rock": "granite",
-        "rockIt": "granito"
-      },
-      "alsoMapped": [
-        "https://www.openstreetmap.org/way/423004802",
-        "https://www.openstreetmap.org/way/423220237",
-        "https://www.openstreetmap.org/way/423220238",
-        "https://www.openstreetmap.org/way/423220239",
-        "https://www.openstreetmap.org/way/423220240",
-        "https://www.openstreetmap.org/way/423220241"
-      ],
-      "sectors": [
-        "osm-way-423004800",
-        "osm-way-423004802",
-        "osm-way-423220237",
-        "osm-way-423220238",
-        "osm-way-423220239",
-        "osm-way-423220240",
-        "osm-way-423220241"
-      ],
-      "elevation": 693,
-      "region": "Lombardia",
-      "province": "Brescia",
-      "provinceCode": "BS",
-      "municipality": "Cimbergo"
-    },
-    {
       "id": "osm-way-637580468",
       "name": "Falesia Di Cisterna",
       "latitude": 45.879842,
@@ -4353,10 +4921,13 @@
         "website": "https://larioclimb.paolo-sonja.net/falesie_lecco/civate/index.html"
       },
       "alsoMapped": [
+        "https://www.openstreetmap.org/way/1546511296",
         "https://www.openstreetmap.org/way/675774889",
+        "https://www.openstreetmap.org/way/1546511293",
         "https://www.openstreetmap.org/way/675774890"
       ],
       "sectors": [
+        "osm-way-1546511293",
         "osm-way-675774890"
       ],
       "elevation": 460,
@@ -4364,6 +4935,30 @@
       "province": "Lecco",
       "provinceCode": "LC",
       "municipality": "Civate"
+    },
+    {
+      "id": "osm-node-13519883872",
+      "name": "Falesia di Colloro",
+      "latitude": 46.009201,
+      "longitude": 8.313592,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13519883872",
+      "details": {
+        "styles": [
+          "sport"
+        ]
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/node/11500068407"
+      ],
+      "sectors": [
+        "osm-node-11500068407"
+      ],
+      "elevation": 647,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Premosello-Chiovenda"
     },
     {
       "id": "osm-way-365050395",
@@ -4603,6 +5198,34 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-12404571819",
+      "name": "Falesia di Monti (settore alto)",
+      "latitude": 45.87073,
+      "longitude": 10.130499,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12404571819",
+      "details": {},
+      "elevation": 1007,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Rogno"
+    },
+    {
+      "id": "osm-node-12404571820",
+      "name": "Falesia di Monti (settore basso)",
+      "latitude": 45.871099,
+      "longitude": 10.131626,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12404571820",
+      "details": {},
+      "elevation": 1033,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Rogno"
+    },
+    {
       "id": "osm-way-1023067086",
       "name": "Falesia di Nasolino",
       "latitude": 45.924307,
@@ -4760,6 +5383,20 @@
       "provinceCode": "CN",
       "municipality": "Barge",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-2935788049",
+      "name": "Falesia di Portiera",
+      "latitude": 45.90052,
+      "longitude": 9.670885,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2935788049",
+      "details": {},
+      "elevation": 854,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "San Giovanni Bianco"
     },
     {
       "id": "osm-way-1304488659",
@@ -4957,6 +5594,20 @@
       "provinceCode": "CN",
       "municipality": "Roccavione",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-2722260563",
+      "name": "Falesia di Rogno",
+      "latitude": 45.860084,
+      "longitude": 10.132539,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2722260563",
+      "details": {},
+      "elevation": 343,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Rogno"
     },
     {
       "id": "osm-way-934309530",
@@ -5222,6 +5873,20 @@
       "municipality": "San Lorenzo Dorsino"
     },
     {
+      "id": "osm-node-6548526942",
+      "name": "Falesia Donatella Coppa",
+      "latitude": 45.667517,
+      "longitude": 8.111589,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6548526942",
+      "details": {},
+      "elevation": 1386,
+      "region": "Piemonte",
+      "province": "Biella",
+      "provinceCode": "BI",
+      "municipality": "Valdilana"
+    },
+    {
       "id": "osm-way-1530360662",
       "name": "Falesia Dos Capèl",
       "latitude": 46.338573,
@@ -5234,6 +5899,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Tesero"
+    },
+    {
+      "id": "osm-node-10053692864",
+      "name": "Falesia Doss di Santa Brigida",
+      "latitude": 46.290845,
+      "longitude": 10.876529,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10053692864",
+      "details": {},
+      "elevation": 1336,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dimaro Folgarida"
     },
     {
       "id": "osm-node-6372974565",
@@ -5262,6 +5941,20 @@
       "province": "Lecco",
       "provinceCode": "LC",
       "municipality": "Abbadia Lariana"
+    },
+    {
+      "id": "osm-node-2433775885",
+      "name": "Falesia Erna",
+      "latitude": 45.861111,
+      "longitude": 9.438758,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2433775885",
+      "details": {},
+      "elevation": 794,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
     },
     {
       "id": "osm-node-10002052545",
@@ -5307,35 +6000,6 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
-    },
-    {
-      "id": "osm-way-498085555",
-      "name": "Falesia Family San Martino",
-      "latitude": 45.927491,
-      "longitude": 10.900272,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/498085555",
-      "details": {
-        "rock": "limestone",
-        "rockIt": "calcare",
-        "styles": [
-          "sport"
-        ],
-        "bolted": true,
-        "website": "https://maps.gardatrentino.it/it/tour/arrampicata/falesia-family-san-martino-17-itinerari-da-3a-al-6b/15370339/"
-      },
-      "alsoMapped": [
-        "https://www.openstreetmap.org/way/641511741",
-        "https://www.openstreetmap.org/node/1725739819"
-      ],
-      "sectors": [
-        "osm-node-1725739819"
-      ],
-      "elevation": 132,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Arco"
     },
     {
       "id": "osm-way-1476546142",
@@ -5463,18 +6127,18 @@
       "municipality": "Lodrino"
     },
     {
-      "id": "osm-way-498495771",
-      "name": "Falesia FuturAmpola",
-      "latitude": 45.858811,
-      "longitude": 10.63661,
+      "id": "osm-node-11942489104",
+      "name": "Falesia Fusine",
+      "latitude": 46.116138,
+      "longitude": 10.135544,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/498495771",
+      "sourceUrl": "https://www.openstreetmap.org/node/11942489104",
       "details": {},
-      "elevation": 824,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Ledro"
+      "elevation": 1242,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Aprica"
     },
     {
       "id": "osm-way-438145101",
@@ -5844,6 +6508,20 @@
       "municipality": "Lumezzane"
     },
     {
+      "id": "osm-node-2433779956",
+      "name": "Falesia Le Torrette",
+      "latitude": 45.893762,
+      "longitude": 9.430958,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2433779956",
+      "details": {},
+      "elevation": 829,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Ballabio"
+    },
+    {
       "id": "osm-way-1049720124",
       "name": "Falesia Maddalena",
       "latitude": 45.548664,
@@ -5944,7 +6622,7 @@
       "sourceUrl": "https://www.openstreetmap.org/way/191006769",
       "details": {
         "gradeMin": "6b",
-        "gradeMax": "8a",
+        "gradeMax": "7b+",
         "rock": "limestone",
         "rockIt": "calcare",
         "styles": [
@@ -6094,6 +6772,20 @@
       "municipality": "Marone"
     },
     {
+      "id": "osm-node-4432155793",
+      "name": "Falesia Monte Corno",
+      "latitude": 45.84014,
+      "longitude": 9.611279,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4432155793",
+      "details": {},
+      "elevation": 1076,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Val Brembilla"
+    },
+    {
       "id": "osm-way-1169298260",
       "name": "Falesia Monte Terlago",
       "latitude": 46.117043,
@@ -6166,6 +6858,25 @@
       "municipality": "Mollia",
       "province": "Vercelli",
       "provinceCode": "VC"
+    },
+    {
+      "id": "osm-node-2329872087",
+      "name": "Falesia Parete Stoppani",
+      "latitude": 45.859937,
+      "longitude": 9.444113,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2329872087",
+      "details": {
+        "styles": [
+          "sport",
+          "multipitch"
+        ]
+      },
+      "elevation": 1082,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
     },
     {
       "id": "osm-node-13196357820",
@@ -6804,6 +7515,20 @@
       "municipality": "Trento"
     },
     {
+      "id": "osm-node-4910839643",
+      "name": "Falesia Tre Porcellini",
+      "latitude": 45.661913,
+      "longitude": 10.595834,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4910839643",
+      "details": {},
+      "elevation": 916,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Toscolano Maderno"
+    },
+    {
       "id": "osm-way-388467649",
       "name": "Falesia Trichera",
       "latitude": 45.226718,
@@ -6973,6 +7698,20 @@
       "municipality": "Villa d'Almè"
     },
     {
+      "id": "osm-node-10873823042",
+      "name": "Falesia Zambana Vecchia",
+      "latitude": 46.137839,
+      "longitude": 11.073843,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10873823042",
+      "details": {},
+      "elevation": 233,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Terre d'Adige"
+    },
+    {
       "id": "osm-node-2433793424",
       "name": "Falesia Zogno",
       "latitude": 45.794962,
@@ -7102,6 +7841,32 @@
       "municipality": "Predazzo"
     },
     {
+      "id": "osm-node-9019705943",
+      "name": "Family San Martino",
+      "latitude": 45.927465,
+      "longitude": 10.899923,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9019705943",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ],
+        "bolted": true,
+        "website": "https://maps.gardatrentino.it/it/tour/arrampicata/falesia-family-san-martino-17-itinerari-da-3a-al-6b/15370339/"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/498085555",
+        "https://www.openstreetmap.org/way/641511741"
+      ],
+      "elevation": 116,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Arco"
+    },
+    {
       "id": "osm-way-1426365986",
       "name": "Fata del Lago",
       "latitude": 46.113731,
@@ -7114,6 +7879,23 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Bieno"
+    },
+    {
+      "id": "osm-node-8372693100",
+      "name": "Ferrata della Balma",
+      "latitude": 45.649222,
+      "longitude": 8.01359,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8372693100",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/845938172"
+      ],
+      "elevation": 726,
+      "region": "Piemonte",
+      "province": "Biella",
+      "provinceCode": "BI",
+      "municipality": "Campiglia Cervo"
     },
     {
       "id": "osm-node-11080638510",
@@ -7181,6 +7963,23 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-14038546800",
+      "name": "Futur Ampola",
+      "latitude": 45.858453,
+      "longitude": 10.636602,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14038546800",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/498495771"
+      ],
+      "elevation": 824,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Ledro"
     },
     {
       "id": "osm-node-6467549651",
@@ -7291,6 +8090,20 @@
       "municipality": "Botticino"
     },
     {
+      "id": "osm-node-9429521481",
+      "name": "Gildo Burgener",
+      "latitude": 45.973641,
+      "longitude": 7.959595,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9429521481",
+      "details": {},
+      "elevation": 1438,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Macugnaga"
+    },
+    {
       "id": "osm-node-1741194816",
       "name": "Gran Placca",
       "latitude": 45.958538,
@@ -7337,26 +8150,12 @@
       "provinceCode": "TO"
     },
     {
-      "id": "osm-relation-8550552",
-      "name": "Grande Placconata",
-      "latitude": 45.996828,
-      "longitude": 10.913312,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/relation/8550552",
-      "details": {},
-      "elevation": 796,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Dro"
-    },
-    {
-      "id": "osm-node-5462504409",
+      "id": "osm-way-1584920233",
       "name": "Grande Reset",
-      "latitude": 44.268796,
-      "longitude": 7.766785,
+      "latitude": 44.268809,
+      "longitude": 7.76675,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/5462504409",
+      "sourceUrl": "https://www.openstreetmap.org/way/1584920233",
       "details": {
         "rock": "quartzite",
         "rockIt": "quarzite",
@@ -7430,6 +8229,20 @@
       "province": "Varese",
       "provinceCode": "VA",
       "municipality": "Varese"
+    },
+    {
+      "id": "osm-relation-21916263",
+      "name": "Guardia di Nato",
+      "latitude": 46.022008,
+      "longitude": 10.937403,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916263",
+      "details": {},
+      "elevation": 437,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dro"
     },
     {
       "id": "osm-relation-19324830",
@@ -7572,6 +8385,20 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-8174679488",
+      "name": "Il Bersaglio, Ranzo",
+      "latitude": 46.062484,
+      "longitude": 10.931585,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8174679488",
+      "details": {},
+      "elevation": 668,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "San Lorenzo Dorsino"
+    },
+    {
       "id": "osm-way-1474083451",
       "name": "Il caimano pietrificato",
       "latitude": 44.668038,
@@ -7644,6 +8471,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Madruzzo"
+    },
+    {
+      "id": "osm-node-3518138425",
+      "name": "Il Ciampasun",
+      "latitude": 44.811573,
+      "longitude": 7.133992,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3518138425",
+      "details": {},
+      "elevation": 820,
+      "municipality": "Villar Pellice",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-way-687568965",
@@ -7728,6 +8569,26 @@
       "province": "Bolzano",
       "provinceCode": "BZ",
       "municipality": "San Candido"
+    },
+    {
+      "id": "osm-node-9563740982",
+      "name": "Isola di Pasqua",
+      "latitude": 45.814564,
+      "longitude": 9.447301,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9563740982",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ]
+      },
+      "elevation": 570,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Calolziocorte"
     },
     {
       "id": "osm-node-6687692953",
@@ -7910,8 +8771,8 @@
     {
       "id": "osm-way-710062458",
       "name": "Klettergarten Kofler zwischen den Wänden",
-      "latitude": 46.922401,
-      "longitude": 12.00087,
+      "latitude": 46.922432,
+      "longitude": 12.000928,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/way/710062458",
       "details": {},
@@ -8127,20 +8988,6 @@
       "municipality": "Gravellona Toce"
     },
     {
-      "id": "osm-way-845938172",
-      "name": "La Balma",
-      "latitude": 45.649341,
-      "longitude": 8.013636,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/845938172",
-      "details": {},
-      "elevation": 726,
-      "region": "Piemonte",
-      "province": "Biella",
-      "provinceCode": "BI",
-      "municipality": "Campiglia Cervo"
-    },
-    {
       "id": "osm-node-2372935820",
       "name": "La Biblioteca",
       "latitude": 45.552202,
@@ -8210,6 +9057,28 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-10746408477",
+      "name": "La Caurga",
+      "latitude": 46.157345,
+      "longitude": 9.663791,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10746408477",
+      "details": {
+        "website": "https://www.forcolaweb.org/percorsi/206-la-caurga-palestra-di-roccia-a-sirta"
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/node/12309298757"
+      ],
+      "sectors": [
+        "osm-node-12309298757"
+      ],
+      "elevation": 298,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Forcola"
+    },
+    {
       "id": "osm-way-687563946",
       "name": "La Cava",
       "latitude": 45.127136,
@@ -8273,6 +9142,34 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Cavedine"
+    },
+    {
+      "id": "osm-node-10272162562",
+      "name": "la Falesia di Oreste",
+      "latitude": 46.010285,
+      "longitude": 9.299532,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10272162562",
+      "details": {},
+      "elevation": 531,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Perledo"
+    },
+    {
+      "id": "osm-node-293114875",
+      "name": "La Gola",
+      "latitude": 46.059599,
+      "longitude": 10.961261,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/293114875",
+      "details": {},
+      "elevation": 387,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
     },
     {
       "id": "osm-way-948457899",
@@ -8367,6 +9264,23 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-10106414677",
+      "name": "La Rossa",
+      "latitude": 45.884736,
+      "longitude": 8.444891,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10106414677",
+      "details": {
+        "rock": "granite",
+        "rockIt": "granito"
+      },
+      "elevation": 1336,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Omegna"
+    },
+    {
       "id": "osm-node-13380808015",
       "name": "La Torraccia",
       "latitude": 45.939797,
@@ -8400,6 +9314,20 @@
       },
       "elevation": 853,
       "municipality": "Viù",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-11080971554",
+      "name": "La Vaccherezza-Viola",
+      "latitude": 45.167581,
+      "longitude": 7.262771,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/11080971554",
+      "details": {},
+      "elevation": 1576,
+      "municipality": "Condove",
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
@@ -8524,6 +9452,62 @@
       "municipality": "Stelvio"
     },
     {
+      "id": "osm-node-1739484465",
+      "name": "Lariosauro",
+      "latitude": 45.873338,
+      "longitude": 9.380356,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/1739484465",
+      "details": {},
+      "elevation": 466,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
+    },
+    {
+      "id": "osm-node-1739484466",
+      "name": "Lariosauro",
+      "latitude": 45.873926,
+      "longitude": 9.379872,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/1739484466",
+      "details": {},
+      "elevation": 313,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
+    },
+    {
+      "id": "osm-node-4478821124",
+      "name": "Lariosauro (Branchiosauro)",
+      "latitude": 45.874786,
+      "longitude": 9.378857,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4478821124",
+      "details": {},
+      "elevation": 289,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
+    },
+    {
+      "id": "osm-node-4478825416",
+      "name": "Lariosauro (Strippopollo)",
+      "latitude": 45.874089,
+      "longitude": 9.379611,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4478825416",
+      "details": {},
+      "elevation": 313,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Lecco"
+    },
+    {
       "id": "osm-node-3583918547",
       "name": "Lastoni di Dro",
       "latitude": 45.955125,
@@ -8604,6 +9588,20 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-765601128",
+      "name": "Limarò",
+      "latitude": 46.047449,
+      "longitude": 10.946136,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/765601128",
+      "details": {},
+      "elevation": 276,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
     },
     {
       "id": "osm-way-513842818",
@@ -8838,6 +9836,20 @@
       "municipality": "Madruzzo"
     },
     {
+      "id": "osm-node-9429521482",
+      "name": "Luciano Bettineschi",
+      "latitude": 45.973559,
+      "longitude": 7.943686,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9429521482",
+      "details": {},
+      "elevation": 1595,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Macugnaga"
+    },
+    {
       "id": "osm-way-1382840191",
       "name": "Lundo - Settore destro",
       "latitude": 45.993875,
@@ -8962,6 +9974,26 @@
       "municipality": "Piode",
       "province": "Vercelli",
       "provinceCode": "VC"
+    },
+    {
+      "id": "osm-way-1425767066",
+      "name": "Masone",
+      "latitude": 45.955855,
+      "longitude": 9.47292,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/1425767066",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ]
+      },
+      "elevation": 1149,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Barzio"
     },
     {
       "id": "osm-node-14116010367",
@@ -9213,6 +10245,20 @@
       "municipality": "Trento"
     },
     {
+      "id": "osm-node-11898905841",
+      "name": "Mazinga",
+      "latitude": 45.860231,
+      "longitude": 10.132689,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/11898905841",
+      "details": {},
+      "elevation": 343,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Rogno"
+    },
+    {
       "id": "osm-node-4795453547",
       "name": "Mescalisio",
       "latitude": 46.094968,
@@ -9251,12 +10297,12 @@
       "municipality": "Costa Volpino"
     },
     {
-      "id": "osm-way-1019167198",
-      "name": "Miroglio",
-      "latitude": 44.265726,
-      "longitude": 7.771208,
+      "id": "osm-way-1584920234",
+      "name": "Miroglio - Falesia dei Distretti \"Beppino Avagnina\"",
+      "latitude": 44.268394,
+      "longitude": 7.768328,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/1019167198",
+      "sourceUrl": "https://www.openstreetmap.org/way/1584920234",
       "details": {
         "rock": "quartzite",
         "rockIt": "quarzite",
@@ -9264,20 +10310,9 @@
           "sport",
           "multipitch"
         ],
-        "website": "https://www.cuneoclimbing.it/relazioni/falesie/frabosa_lockdown.pdf",
-        "gradeMin": "4",
-        "gradeMax": "6b"
+        "website": "https://www.cuneoclimbing.it/relazioni/falesie/miroglio.pdf"
       },
-      "alsoMapped": [
-        "https://www.openstreetmap.org/way/391571405",
-        "https://www.openstreetmap.org/node/13018258016"
-      ],
-      "sectors": [
-        "osm-way-1019167198",
-        "osm-way-391571405",
-        "osm-node-13018258016"
-      ],
-      "elevation": 1219,
+      "elevation": 1127,
       "province": "Cuneo",
       "provinceCode": "CN",
       "municipality": "Frabosa Sottana",
@@ -9320,14 +10355,14 @@
       "municipality": "Trodena nel Parco Naturale"
     },
     {
-      "id": "osm-node-14221255302",
-      "name": "Monte Bento",
-      "latitude": 45.995566,
-      "longitude": 10.912607,
+      "id": "osm-relation-21916235",
+      "name": "Monte Brento",
+      "latitude": 45.991061,
+      "longitude": 10.904999,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/14221255302",
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916235",
       "details": {},
-      "elevation": 610,
+      "elevation": 1114,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
@@ -9527,6 +10562,32 @@
       "municipality": "Introbio"
     },
     {
+      "id": "osm-node-5140946526",
+      "name": "Muro dell'Asino",
+      "latitude": 45.930044,
+      "longitude": 10.887371,
+      "aspect": "W",
+      "sourceUrl": "https://www.openstreetmap.org/node/5140946526",
+      "details": {
+        "gradeMin": "4c",
+        "gradeMax": "6a",
+        "gradeMean": "5b",
+        "length": 9,
+        "lengthMin": 8,
+        "lengthMax": 10,
+        "styles": [
+          "sport"
+        ],
+        "bolted": true,
+        "website": "https://maps.gardatrentino.it/de/tour/alpinklettern/muro-dell-asino-klettergarten--45-routen-von-4a-bis-6b-/7922669/"
+      },
+      "elevation": 294,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Arco"
+    },
+    {
       "id": "osm-way-485227805",
       "name": "Muro dell'Ilex",
       "latitude": 45.737999,
@@ -9623,6 +10684,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Segonzano"
+    },
+    {
+      "id": "osm-node-8059676615",
+      "name": "Muro Scalare Pradasc",
+      "latitude": 46.269636,
+      "longitude": 9.878639,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8059676615",
+      "details": {},
+      "elevation": 974,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Lanzada"
     },
     {
       "id": "osm-way-1174013433",
@@ -9816,6 +10891,61 @@
       "municipality": "Dro"
     },
     {
+      "id": "osm-node-5171079124",
+      "name": "Palestra Comunale di Arrampicata della Sassella",
+      "latitude": 46.163163,
+      "longitude": 9.830355,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/5171079124",
+      "details": {},
+      "elevation": 319,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Sondrio"
+    },
+    {
+      "id": "osm-way-68567285",
+      "name": "Palestra d'arrampicata",
+      "latitude": 45.462589,
+      "longitude": 7.319688,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/68567285",
+      "details": {},
+      "elevation": 1554,
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO",
+      "municipality": "Noasca"
+    },
+    {
+      "id": "osm-way-1584920239",
+      "name": "Palestra di arrampicata",
+      "latitude": 44.270275,
+      "longitude": 7.768205,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/1584920239",
+      "details": {
+        "rock": "quartzite",
+        "rockIt": "quarzite",
+        "styles": [
+          "sport",
+          "multipitch"
+        ]
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/1592420255"
+      ],
+      "sectors": [
+        "osm-way-1592420255"
+      ],
+      "elevation": 1031,
+      "province": "Cuneo",
+      "provinceCode": "CN",
+      "municipality": "Frabosa Sottana",
+      "region": "Piemonte"
+    },
+    {
       "id": "osm-node-8599382252",
       "name": "Palestra di arrampicata del morissolo",
       "latitude": 46.020875,
@@ -9852,6 +10982,52 @@
       "provinceCode": "CN",
       "municipality": "Entracque",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-9215554165",
+      "name": "Palestra di Bettola",
+      "latitude": 45.991547,
+      "longitude": 8.41208,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9215554165",
+      "details": {
+        "styles": [
+          "multipitch"
+        ]
+      },
+      "elevation": 443,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Mergozzo"
+    },
+    {
+      "id": "osm-node-3267107948",
+      "name": "Palestra di Castei",
+      "latitude": 46.152782,
+      "longitude": 10.139876,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3267107948",
+      "details": {},
+      "elevation": 1277,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Aprica"
+    },
+    {
+      "id": "osm-node-6201229475",
+      "name": "Palestra di roccia",
+      "latitude": 46.047123,
+      "longitude": 8.256412,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6201229475",
+      "details": {},
+      "elevation": 285,
+      "region": "Piemonte",
+      "province": "Verbano-Cusio-Ossola",
+      "provinceCode": "VB",
+      "municipality": "Pallanzeno"
     },
     {
       "id": "osm-node-2747184346",
@@ -9964,6 +11140,20 @@
       "municipality": "Trento"
     },
     {
+      "id": "osm-node-7292319150",
+      "name": "Palestra di roccia Corniano",
+      "latitude": 45.871966,
+      "longitude": 10.965865,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/7292319150",
+      "details": {},
+      "elevation": 1153,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Mori"
+    },
+    {
       "id": "osm-relation-18915445",
       "name": "Palestra di roccia del gruppo speleologico prealpino",
       "latitude": 45.867764,
@@ -10067,6 +11257,20 @@
       "municipality": "Traversella"
     },
     {
+      "id": "osm-node-14004272973",
+      "name": "Palestra di roccia Guido Filisetti",
+      "latitude": 45.86395,
+      "longitude": 8.064816,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14004272973",
+      "details": {},
+      "elevation": 1005,
+      "region": "Piemonte",
+      "province": "Vercelli",
+      "provinceCode": "VC",
+      "municipality": "Alto Sermenza"
+    },
+    {
       "id": "osm-node-9904213314",
       "name": "Palestra di roccia Il Crènch",
       "latitude": 45.746199,
@@ -10079,6 +11283,20 @@
       "province": "Brescia",
       "provinceCode": "BS",
       "municipality": "Idro"
+    },
+    {
+      "id": "osm-node-6861655431",
+      "name": "Palestra di Roccia Oliva",
+      "latitude": 45.714736,
+      "longitude": 8.168562,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/6861655431",
+      "details": {},
+      "elevation": 1207,
+      "region": "Piemonte",
+      "province": "Biella",
+      "provinceCode": "BI",
+      "municipality": "Coggiola"
     },
     {
       "id": "osm-node-3658805427",
@@ -10111,6 +11329,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Trento"
+    },
+    {
+      "id": "osm-node-287973907",
+      "name": "Palestra di Roccia Sasias",
+      "latitude": 46.380739,
+      "longitude": 10.95993,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/287973907",
+      "details": {},
+      "elevation": 830,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Caldes"
     },
     {
       "id": "osm-node-7717744440",
@@ -10155,20 +11387,6 @@
       "municipality": "Primiero San Martino di Castrozza"
     },
     {
-      "id": "osm-node-9798707997",
-      "name": "Palestra Regina del Lago",
-      "latitude": 45.864079,
-      "longitude": 10.827383,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/9798707997",
-      "details": {},
-      "elevation": 422,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Ledro"
-    },
-    {
       "id": "osm-relation-18757044",
       "name": "Palestra Ronchetti",
       "latitude": 46.03837,
@@ -10199,6 +11417,34 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Ossana"
+    },
+    {
+      "id": "osm-node-12175014672",
+      "name": "Palm Beach",
+      "latitude": 46.364993,
+      "longitude": 9.365002,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12175014672",
+      "details": {},
+      "elevation": 858,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "San Giacomo Filippo"
+    },
+    {
+      "id": "osm-node-12172355976",
+      "name": "Palm beach - settore moulinette",
+      "latitude": 46.36531,
+      "longitude": 9.366499,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/12172355976",
+      "details": {},
+      "elevation": 889,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "San Giacomo Filippo"
     },
     {
       "id": "osm-node-14263432326",
@@ -10236,22 +11482,60 @@
       "municipality": "Madruzzo"
     },
     {
-      "id": "osm-node-14265216131",
-      "name": "Paramide Lakshmi",
-      "latitude": 45.97283,
-      "longitude": 10.91258,
+      "id": "osm-node-11073354980",
+      "name": "Paradìs di càn",
+      "latitude": 46.278033,
+      "longitude": 9.342874,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/14265216131",
-      "details": {
-        "styles": [
-          "sport"
-        ]
-      },
-      "elevation": 424,
+      "sourceUrl": "https://www.openstreetmap.org/node/11073354980",
+      "details": {},
+      "elevation": 913,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Gordona"
+    },
+    {
+      "id": "osm-way-506441453",
+      "name": "Parco Avventura in Pineta",
+      "latitude": 45.880942,
+      "longitude": 9.919862,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/way/506441453",
+      "details": {},
+      "elevation": 574,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Clusone"
+    },
+    {
+      "id": "osm-node-1493354852",
+      "name": "Parco dell'Arrampicata Val Lomasone - Settore Roccia dei Folletti",
+      "latitude": 45.972459,
+      "longitude": 10.865473,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/1493354852",
+      "details": {},
+      "elevation": 620,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
-      "municipality": "Dro"
+      "municipality": "Comano Terme"
+    },
+    {
+      "id": "osm-node-765601126",
+      "name": "Parco di arrampicata \"Limarock\"",
+      "latitude": 46.060789,
+      "longitude": 10.925281,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/765601126",
+      "details": {},
+      "elevation": 426,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
     },
     {
       "id": "osm-node-961334519",
@@ -10290,6 +11574,25 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Nago-Torbole"
+    },
+    {
+      "id": "osm-node-13028392230",
+      "name": "Parete dei Cervi",
+      "latitude": 45.123073,
+      "longitude": 7.025466,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13028392230",
+      "details": {
+        "gradeMin": "6a",
+        "gradeMax": "9a",
+        "routes": 21,
+        "website": "https://www.altox.it/ValsusaFalesie/gravere_cervi.htm"
+      },
+      "elevation": 862,
+      "municipality": "Gravere",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-way-807967178",
@@ -10360,20 +11663,6 @@
       "provinceCode": "CN",
       "municipality": "Sanfront",
       "region": "Piemonte"
-    },
-    {
-      "id": "osm-way-242743640",
-      "name": "Parete del Limarò",
-      "latitude": 46.047908,
-      "longitude": 10.946198,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/242743640",
-      "details": {},
-      "elevation": 410,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Madruzzo"
     },
     {
       "id": "osm-node-11960767092",
@@ -10615,13 +11904,16 @@
       "municipality": "Tre Ville"
     },
     {
-      "id": "osm-way-818012360",
-      "name": "Pera Aquila",
-      "latitude": 45.871938,
-      "longitude": 8.444555,
+      "id": "osm-node-7993340846",
+      "name": "Pera aquila",
+      "latitude": 45.871963,
+      "longitude": 8.444512,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/818012360",
+      "sourceUrl": "https://www.openstreetmap.org/node/7993340846",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/818012360"
+      ],
       "elevation": 1280,
       "region": "Piemonte",
       "province": "Verbano-Cusio-Ossola",
@@ -10657,6 +11949,20 @@
       "provinceCode": "TO"
     },
     {
+      "id": "osm-relation-21916260",
+      "name": "Pian dela Paia",
+      "latitude": 46.009394,
+      "longitude": 10.926699,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916260",
+      "details": {},
+      "elevation": 698,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dro"
+    },
+    {
       "id": "osm-node-14280793493",
       "name": "Pian della Balma",
       "latitude": 45.431279,
@@ -10675,6 +11981,20 @@
       "province": "Torino",
       "provinceCode": "TO",
       "municipality": "Ceresole Reale"
+    },
+    {
+      "id": "osm-node-5507936241",
+      "name": "Piancogno Canyon",
+      "latitude": 45.938553,
+      "longitude": 10.246441,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/5507936241",
+      "details": {},
+      "elevation": 409,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
     },
     {
       "id": "osm-node-13769332288",
@@ -10699,6 +12019,23 @@
       "provinceCode": "CN",
       "municipality": "Sanfront",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-3470008090",
+      "name": "Piccolo Dain - Parete della Centrale",
+      "latitude": 46.047487,
+      "longitude": 10.945994,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3470008090",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/242743640"
+      ],
+      "elevation": 276,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
     },
     {
       "id": "osm-node-12983543648",
@@ -10755,6 +12092,20 @@
       "municipality": "Ceresole Reale"
     },
     {
+      "id": "osm-relation-21916262",
+      "name": "Pietramurata",
+      "latitude": 46.020834,
+      "longitude": 10.935701,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916262",
+      "details": {},
+      "elevation": 539,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dro"
+    },
+    {
       "id": "osm-node-9176169531",
       "name": "Pilastrini",
       "latitude": 45.960178,
@@ -10769,6 +12120,20 @@
       "municipality": "Introbio"
     },
     {
+      "id": "osm-node-11898905839",
+      "name": "Pilastro dei Pitoti",
+      "latitude": 45.861925,
+      "longitude": 10.133645,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/11898905839",
+      "details": {},
+      "elevation": 474,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Rogno"
+    },
+    {
       "id": "osm-node-11252688503",
       "name": "Piramide",
       "latitude": 45.4526,
@@ -10781,6 +12146,20 @@
       "province": "Torino",
       "provinceCode": "TO",
       "municipality": "Noasca"
+    },
+    {
+      "id": "osm-relation-21916302",
+      "name": "Piramide Lakshmi",
+      "latitude": 45.972659,
+      "longitude": 10.913133,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916302",
+      "details": {},
+      "elevation": 424,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dro"
     },
     {
       "id": "osm-relation-21446393",
@@ -10810,6 +12189,9 @@
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/node/8897185202",
       "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/961830141"
+      ],
       "elevation": 991,
       "province": "Trento",
       "provinceCode": "TN",
@@ -11159,6 +12541,20 @@
       "provinceCode": "TO"
     },
     {
+      "id": "osm-node-14476694203",
+      "name": "Placche del triangolo",
+      "latitude": 45.959191,
+      "longitude": 9.454697,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14476694203",
+      "details": {},
+      "elevation": 779,
+      "region": "Lombardia",
+      "province": "Lecco",
+      "provinceCode": "LC",
+      "municipality": "Introbio"
+    },
+    {
       "id": "osm-way-671210249",
       "name": "Placche della Comodità",
       "latitude": 45.175126,
@@ -11173,6 +12569,20 @@
       "region": "Piemonte",
       "province": "Torino",
       "provinceCode": "TO"
+    },
+    {
+      "id": "osm-node-9811232419",
+      "name": "Placche di Baone",
+      "latitude": 45.924533,
+      "longitude": 10.87184,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9811232419",
+      "details": {},
+      "elevation": 228,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Arco"
     },
     {
       "id": "osm-way-688596625",
@@ -11252,20 +12662,6 @@
       "region": "Piemonte"
     },
     {
-      "id": "osm-relation-15866267",
-      "name": "Placche Zebrate",
-      "latitude": 45.999583,
-      "longitude": 10.918415,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/relation/15866267",
-      "details": {},
-      "elevation": 527,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Dro"
-    },
-    {
       "id": "osm-way-860340484",
       "name": "Placchette del San Martino",
       "latitude": 45.871593,
@@ -11336,6 +12732,26 @@
       "region": "Piemonte"
     },
     {
+      "id": "osm-node-2338603983",
+      "name": "Policromuro",
+      "latitude": 45.929185,
+      "longitude": 10.902585,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2338603983",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/node/1725739819"
+      ],
+      "sectors": [
+        "osm-node-1725739819"
+      ],
+      "elevation": 234,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Arco"
+    },
+    {
       "id": "osm-way-948457900",
       "name": "Politeama",
       "latitude": 45.839087,
@@ -11396,6 +12812,28 @@
       "province": "Verbano-Cusio-Ossola",
       "provinceCode": "VB",
       "municipality": "Baceno"
+    },
+    {
+      "id": "osm-node-3898559962",
+      "name": "Porta delle Cornacchie",
+      "latitude": 45.96131,
+      "longitude": 9.736447,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/3898559962",
+      "details": {
+        "gradeMin": "5a",
+        "gradeMax": "7c+",
+        "rock": "verrucano",
+        "styles": [
+          "sport"
+        ],
+        "website": "http://www.valbrembanaweb.org/varie/falesia.pdf"
+      },
+      "elevation": 1094,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Isola di Fondra"
     },
     {
       "id": "osm-node-12255821505",
@@ -11603,18 +13041,41 @@
       "provinceCode": "TO"
     },
     {
-      "id": "osm-way-202336823",
+      "id": "osm-node-14401575624",
       "name": "Red Point Wall",
-      "latitude": 45.944457,
-      "longitude": 10.892293,
+      "latitude": 45.944211,
+      "longitude": 10.892259,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/202336823",
-      "details": {},
+      "sourceUrl": "https://www.openstreetmap.org/node/14401575624",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ]
+      },
       "elevation": 269,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Arco"
+    },
+    {
+      "id": "osm-node-9798717408",
+      "name": "Regina del Lago - Settore A",
+      "latitude": 45.864904,
+      "longitude": 10.827551,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9798717408",
+      "details": {},
+      "alsoMapped": [
+        "https://www.openstreetmap.org/relation/21916230"
+      ],
+      "elevation": 528,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Ledro"
     },
     {
       "id": "osm-node-9798755347",
@@ -11625,14 +13086,26 @@
       "sourceUrl": "https://www.openstreetmap.org/node/9798755347",
       "details": {},
       "alsoMapped": [
-        "https://www.openstreetmap.org/node/2823299117",
         "https://www.openstreetmap.org/node/2823299116"
       ],
       "sectors": [
-        "osm-node-2823299117",
         "osm-node-2823299116"
       ],
       "elevation": 490,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Ledro"
+    },
+    {
+      "id": "osm-node-9798755348",
+      "name": "Regina del Lago - settore D, Piccolo Budda",
+      "latitude": 45.863772,
+      "longitude": 10.829025,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9798755348",
+      "details": {},
+      "elevation": 486,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
@@ -11647,34 +13120,12 @@
       "sourceUrl": "https://www.openstreetmap.org/node/9798755346",
       "details": {},
       "alsoMapped": [
-        "https://www.openstreetmap.org/node/9798717408",
         "https://www.openstreetmap.org/node/2823309736"
       ],
       "sectors": [
-        "osm-node-9798717408",
         "osm-node-2823309736"
       ],
       "elevation": 490,
-      "province": "Trento",
-      "provinceCode": "TN",
-      "region": "Trentino-Alto Adige",
-      "municipality": "Ledro"
-    },
-    {
-      "id": "osm-node-9798755348",
-      "name": "Regina del Lago- settore D Piccolo Budda",
-      "latitude": 45.863772,
-      "longitude": 10.829025,
-      "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/node/9798755348",
-      "details": {},
-      "alsoMapped": [
-        "https://www.openstreetmap.org/node/2823294379"
-      ],
-      "sectors": [
-        "osm-node-2823294379"
-      ],
-      "elevation": 486,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
@@ -11882,6 +13333,20 @@
       "provinceCode": "TO"
     },
     {
+      "id": "osm-node-2804667204",
+      "name": "Rocca Parei",
+      "latitude": 45.025043,
+      "longitude": 7.265125,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/2804667204",
+      "details": {},
+      "elevation": 1434,
+      "municipality": "Giaveno",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-node-12919946095",
       "name": "Rocca Parvo Boulder Area",
       "latitude": 44.392513,
@@ -12040,6 +13505,20 @@
       "provinceCode": "CN",
       "municipality": "Crissolo",
       "region": "Piemonte"
+    },
+    {
+      "id": "osm-node-4830519597",
+      "name": "roccia Prombis",
+      "latitude": 45.939571,
+      "longitude": 11.250028,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/4830519597",
+      "details": {},
+      "elevation": 1151,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Lavarone"
     },
     {
       "id": "osm-node-854719353",
@@ -12233,6 +13712,34 @@
       "municipality": "Madruzzo"
     },
     {
+      "id": "osm-node-14302379772",
+      "name": "Sarche mid",
+      "latitude": 46.040086,
+      "longitude": 10.94475,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14302379772",
+      "details": {},
+      "elevation": 484,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
+    },
+    {
+      "id": "osm-node-14302245275",
+      "name": "Sarche Upper",
+      "latitude": 46.040554,
+      "longitude": 10.945071,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/14302245275",
+      "details": {},
+      "elevation": 384,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Madruzzo"
+    },
+    {
       "id": "osm-node-4018391160",
       "name": "Sas dei 4 pini",
       "latitude": 45.857271,
@@ -12345,12 +13852,12 @@
       "municipality": "Selva di Val Gardena"
     },
     {
-      "id": "osm-way-231956641",
-      "name": "Sasso bianco",
-      "latitude": 46.30733,
-      "longitude": 9.405068,
+      "id": "osm-node-9429027376",
+      "name": "Sasso Bianco",
+      "latitude": 46.307126,
+      "longitude": 9.404863,
       "aspect": null,
-      "sourceUrl": "https://www.openstreetmap.org/way/231956641",
+      "sourceUrl": "https://www.openstreetmap.org/node/9429027376",
       "details": {
         "rock": "granite",
         "rockIt": "granito",
@@ -12359,7 +13866,10 @@
           "multipitch"
         ]
       },
-      "elevation": 580,
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/231956641"
+      ],
+      "elevation": 549,
       "region": "Lombardia",
       "province": "Sondrio",
       "provinceCode": "SO",
@@ -12952,6 +14462,30 @@
       "municipality": "Nago-Torbole"
     },
     {
+      "id": "osm-node-13261058869",
+      "name": "Settore D",
+      "latitude": 45.940833,
+      "longitude": 10.252503,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13261058869",
+      "details": {
+        "rock": "limestone",
+        "rockIt": "calcare",
+        "styles": [
+          "sport"
+        ],
+        "bolted": true
+      },
+      "alsoMapped": [
+        "https://www.openstreetmap.org/way/235311109"
+      ],
+      "elevation": 386,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
+    },
+    {
       "id": "osm-node-12304593894",
       "name": "Settore Destro",
       "latitude": 45.849139,
@@ -12980,6 +14514,20 @@
       "municipality": "Asso"
     },
     {
+      "id": "osm-node-13261058867",
+      "name": "Settore Dx",
+      "latitude": 45.94098,
+      "longitude": 10.253381,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13261058867",
+      "details": {},
+      "elevation": 341,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
+    },
+    {
       "id": "osm-node-5240047639",
       "name": "Settore Esperti",
       "latitude": 45.998562,
@@ -12992,6 +14540,20 @@
       "province": "Verbano-Cusio-Ossola",
       "provinceCode": "VB",
       "municipality": "Mergozzo"
+    },
+    {
+      "id": "osm-node-13261058871",
+      "name": "Settore F",
+      "latitude": 45.940709,
+      "longitude": 10.252226,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13261058871",
+      "details": {},
+      "elevation": 351,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "provinceCode": "BS",
+      "municipality": "Piancogno"
     },
     {
       "id": "osm-node-11202410574",
@@ -13052,6 +14614,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Arco"
+    },
+    {
+      "id": "osm-node-8086028989",
+      "name": "settore nuovo",
+      "latitude": 45.879279,
+      "longitude": 8.636026,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8086028989",
+      "details": {},
+      "elevation": 451,
+      "region": "Lombardia",
+      "province": "Varese",
+      "provinceCode": "VA",
+      "municipality": "Sangiano"
     },
     {
       "id": "osm-node-13376186365",
@@ -13387,6 +14963,20 @@
       "municipality": "Ornavasso"
     },
     {
+      "id": "osm-node-13358990982",
+      "name": "Striature Nere",
+      "latitude": 45.145582,
+      "longitude": 7.122827,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13358990982",
+      "details": {},
+      "elevation": 603,
+      "municipality": "Bussoleno",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-node-7035170140",
       "name": "Sunny Spot",
       "latitude": 46.05813,
@@ -13403,6 +14993,20 @@
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Stenico"
+    },
+    {
+      "id": "osm-node-7646472242",
+      "name": "T-becco",
+      "latitude": 46.310338,
+      "longitude": 9.405628,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/7646472242",
+      "details": {},
+      "elevation": 603,
+      "region": "Lombardia",
+      "province": "Sondrio",
+      "provinceCode": "SO",
+      "municipality": "Prata Camportaccio"
     },
     {
       "id": "osm-node-13184333729",
@@ -13478,6 +15082,20 @@
       "province": "Brescia",
       "provinceCode": "BS",
       "municipality": "Marone"
+    },
+    {
+      "id": "osm-node-13358996449",
+      "name": "Terrazze di Avalon",
+      "latitude": 45.146157,
+      "longitude": 7.123281,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13358996449",
+      "details": {},
+      "elevation": 647,
+      "municipality": "Bussoleno",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-node-12465337992",
@@ -13741,6 +15359,20 @@
       "municipality": "Dro"
     },
     {
+      "id": "osm-relation-21916259",
+      "name": "Transatlatico",
+      "latitude": 46.01372,
+      "longitude": 10.930144,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/relation/21916259",
+      "details": {},
+      "elevation": 534,
+      "province": "Trento",
+      "provinceCode": "TN",
+      "region": "Trentino-Alto Adige",
+      "municipality": "Dro"
+    },
+    {
       "id": "osm-node-5761846753",
       "name": "Traole - Settore A-G",
       "latitude": 45.869167,
@@ -13945,6 +15577,90 @@
       "municipality": "Rovereto"
     },
     {
+      "id": "osm-node-13265485909",
+      "name": "Valgua: Funghetto",
+      "latitude": 45.782971,
+      "longitude": 9.774601,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13265485909",
+      "details": {},
+      "elevation": 786,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
+      "id": "osm-node-13253639196",
+      "name": "Valgua: Minolandia",
+      "latitude": 45.778601,
+      "longitude": 9.780786,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13253639196",
+      "details": {},
+      "elevation": 570,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
+      "id": "osm-node-13253935938",
+      "name": "Valgua: Orrido",
+      "latitude": 45.778297,
+      "longitude": 9.780671,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13253935938",
+      "details": {},
+      "elevation": 548,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
+      "id": "osm-node-13253935943",
+      "name": "Valgua: Poppa e Prua",
+      "latitude": 45.779347,
+      "longitude": 9.778491,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13253935943",
+      "details": {},
+      "elevation": 627,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
+      "id": "osm-node-13253639194",
+      "name": "Valgua: Scoglio",
+      "latitude": 45.778297,
+      "longitude": 9.778408,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13253639194",
+      "details": {},
+      "elevation": 613,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
+      "id": "osm-node-13253639193",
+      "name": "Valgua: Valguasia",
+      "latitude": 45.781168,
+      "longitude": 9.777229,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/13253639193",
+      "details": {},
+      "elevation": 685,
+      "region": "Lombardia",
+      "province": "Bergamo",
+      "provinceCode": "BG",
+      "municipality": "Aviatico"
+    },
+    {
       "id": "osm-relation-21261019",
       "name": "Valle dell'Orco",
       "latitude": 45.435914,
@@ -14043,6 +15759,20 @@
       "municipality": "San Giacomo Filippo"
     },
     {
+      "id": "osm-node-9734532618",
+      "name": "Via di Chimbo - 1 x 5A",
+      "latitude": 45.405147,
+      "longitude": 7.532468,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/9734532618",
+      "details": {},
+      "elevation": 533,
+      "municipality": "Sparone",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
+    },
+    {
       "id": "osm-way-543843034",
       "name": "Via Ferrata Rocca dei Corvi",
       "latitude": 44.266183,
@@ -14083,6 +15813,20 @@
       "province": "Biella",
       "provinceCode": "BI",
       "municipality": "Biella"
+    },
+    {
+      "id": "osm-node-10980252328",
+      "name": "Via Intersezionale del monte Pirchiriano",
+      "latitude": 45.103564,
+      "longitude": 7.342531,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/10980252328",
+      "details": {},
+      "elevation": 362,
+      "municipality": "Sant'Ambrogio di Torino",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-way-829683435",
@@ -14267,16 +16011,30 @@
     {
       "id": "osm-relation-21446410",
       "name": "Zebrata",
-      "latitude": 45.998093,
-      "longitude": 10.916766,
+      "latitude": 45.997795,
+      "longitude": 10.919858,
       "aspect": null,
       "sourceUrl": "https://www.openstreetmap.org/relation/21446410",
       "details": {},
-      "elevation": 621,
+      "elevation": 332,
       "province": "Trento",
       "provinceCode": "TN",
       "region": "Trentino-Alto Adige",
       "municipality": "Dro"
+    },
+    {
+      "id": "osm-node-8775794455",
+      "name": "Zia",
+      "latitude": 45.128307,
+      "longitude": 7.232018,
+      "aspect": null,
+      "sourceUrl": "https://www.openstreetmap.org/node/8775794455",
+      "details": {},
+      "elevation": 505,
+      "municipality": "Borgone Susa",
+      "region": "Piemonte",
+      "province": "Torino",
+      "provinceCode": "TO"
     },
     {
       "id": "osm-node-3097814772",
